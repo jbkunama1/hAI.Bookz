@@ -23,6 +23,7 @@ Katalog für die eigene Bibliothek aus gedruckten Büchern. Der Stack nutzt das 
 | Dienst | Image | Netz | Daten |
 |---|---|---|---|
 | `app` | `gcorbaz/mybibli` | `highfishNetwork` | `/opt/hai-bookz/{covers,logs,backups}` |
+| `init` | `busybox:1.37` | kein Netz | setzt einmalig Besitzer 1000 für `covers`, `logs`, `backups` |
 | `db` | `mariadb:10.11` | `highfishNetwork` (kein Host-Port) | `/opt/hai-bookz/db` |
 
 Port: `HOST_PORT` (Standard 8007) → Container 8080. Healthcheck auf `/health`.
@@ -30,6 +31,7 @@ Port: `HOST_PORT` (Standard 8007) → Container 8080. Healthcheck auf `/health`.
 ## 🚀 Installation
 
 ```bash
+# optional – der Dienst `init` erledigt das beim Start automatisch
 sudo mkdir -p /opt/hai-bookz/{covers,logs,backups,db}
 sudo chown -R 1000:1000 /opt/hai-bookz/{covers,logs,backups}
 sudo chmod 700 /opt/hai-bookz/backups

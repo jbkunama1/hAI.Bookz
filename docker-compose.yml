@@ -1,6 +1,17 @@
 # hAI.Bookz – Bücherkatalog mit mybibli (Upstream: guycorbaz/mybibli, AGPL-3.0)
 # Portainer-Stack. Alle Werte kommen aus den Portainer-Umgebungsvariablen (siehe .env.example).
 services:
+  init:
+    image: busybox:1.37
+    container_name: hai-bookz-init
+    user: "0:0"
+    command: ["sh", "-c", "mkdir -p /d/covers /d/logs /d/backups && chown 1000:1000 /d/covers /d/logs /d/backups && chmod 700 /d/backups"]
+    volumes:
+      - /opt/hai-bookz:/d
+    network_mode: none
+    mem_limit: 32m
+    restart: "no"
+
   app:
     image: gcorbaz/mybibli:${MYBIBLI_TAG:-latest}
     container_name: hai-bookz
@@ -33,6 +44,8 @@ services:
       retries: 3
       start_period: 30s
     depends_on:
+      init:
+        condition: service_completed_successfully
       db:
         condition: service_healthy
     labels:
