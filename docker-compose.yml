@@ -1,0 +1,71 @@
+# hAI.Bookz – Bücherkatalog mit mybibli (Upstream: guycorbaz/mybibli, AGPL-3.0)
+# Portainer-Stack. Alle Werte kommen aus den Portainer-Umgebungsvariablen (siehe .env.example).
+services:
+  app:
+    image: gcorbaz/mybibli:${MYBIBLI_TAG:-latest}
+    container_name: hai-bookz
+    user: "1000:1000"
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    mem_limit: 512m
+    ports:
+      - "${HOST_PORT:-8007}:8080"
+    environment:
+      DATABASE_URL: mysql://mybibli:${MYSQL_PASSWORD:?MYSQL_PASSWORD fehlt}@hai-bookz-db:3306/mybibli?charset=utf8mb4
+      HOST: 0.0.0.0
+      PORT: "8080"
+      MYBIBLI_LOG_LEVEL: info
+      MYBIBLI_COOKIE_SECURE: ${MYBIBLI_COOKIE_SECURE:-false}
+      MYBIBLI_MCP_ALLOWED_HOSTS: ${MYBIBLI_MCP_ALLOWED_HOSTS:-}
+    volumes:
+      - /opt/hai-bookz/covers:/app/covers
+      - /opt/hai-bookz/logs:/var/log/mybibli
+      - /opt/hai-bookz/backups:/app/backups
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8080/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+    depends_on:
+      db:
+        condition: service_healthy
+    labels:
+      - com.centurylinklabs.watchtower.enable=true
+    networks:
+      - highfishNetwork
+    restart: unless-stopped
+
+  db:
+    image: mariadb:10.11
+    container_name: hai-bookz-db
+    mem_limit: 512m
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?MYSQL_ROOT_PASSWORD fehlt}
+      MYSQL_DATABASE: mybibli
+      MYSQL_USER: mybibli
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:?MYSQL_PASSWORD fehlt}
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+    volumes:
+      - /opt/hai-bookz/db:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    labels:
+      - com.centurylinklabs.watchtower.enable=true
+    networks:
+      - highfishNetwork
+    restart: unless-stopped
+
+networks:
+  highfishNetwork:
+    external: true
