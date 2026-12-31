@@ -56,7 +56,7 @@ login(){
   local code
   code=$(curl -s -o /dev/null -w '%{http_code}' -b "$JAR" -c "$JAR" \
     --data-urlencode "username=$USER_NAME" --data-urlencode "password@-" \
-    --data-urlencode "_csrf_token=$CSRF" "$BASE/login" <<<"$pw")
+    --data-urlencode "_csrf_token=$CSRF" "$BASE/login" < <(printf "%s" "$pw"))
   unset pw
   CSRF="$(get /catalog | csrf_from)"
   [ -n "$CSRF" ] && grep -q "$USER_NAME\|logout" <(get /catalog) \
