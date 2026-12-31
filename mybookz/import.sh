@@ -71,7 +71,7 @@ standorte(){
   declare -A ID
   while IFS=';' read -r lc key name par; do
     [ "$lc" = lcode ] && continue
-    if [ -z "$par" ]; then typ=Furniture; pid=""; else typ=Shelf; pid="${ID[$par]:-}"; fi
+    if [ -z "$par" ]; then typ="${TYP_MOEBEL:-Möbel}"; pid=""; else typ="${TYP_BRETT:-Regalboden}"; pid="${ID[$par]:-}"; fi
     if [ $DRY = 1 ]; then log "DRY Standort $lc $name ($typ, Eltern ${par:--})"; continue; fi
     r=$(post /locations "name=$name" "node_type=$typ" "label=$lc" "parent_id=$pid")
     log "Standort $lc $name → HTTP $(status_of "$r")"
