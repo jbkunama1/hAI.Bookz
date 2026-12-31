@@ -74,10 +74,8 @@ standorte(){
     if [ -z "$par" ]; then typ="${TYP_MOEBEL:-Möbel}"; pid=""; else typ="${TYP_BRETT:-Regalboden}"; pid="${ID[$par]:-}"; fi
     if [ $DRY = 1 ]; then log "DRY Standort $lc $name ($typ, Eltern ${par:--})"; continue; fi
     r=$(post /locations "name=$name" "node_type=$typ" "label=$lc" "parent_id=$pid")
-    log "Standort $lc $name → HTTP $(status_of "$r")"
-    ID[$key]=$(get /locations | grep -o "/locations/[0-9]\+/edit[^>]*>[^<]*" | grep -F "$name" \
-               | head -1 | grep -o '[0-9]\+' | head -1 || true)
-    [ -n "${ID[$key]}" ] || ID[$key]=$(get /locations | tr '\n' ' ' | grep -o "data-id=\"[0-9]*\"[^<]*$lc" | grep -o '[0-9]\+' | head -1 || true)
+    log "Standort $lc $name (Eltern-ID ${pid:--}) → HTTP $(status_of "$r")"
+    ID[$key]=$(get /locations | grep -o "/locations/[0-9]*/edit\" [^>]*aria-label=\"$name bearbeiten\"" | head -1 | grep -o "[0-9]\+" | head -1 || true)
   done < "$ORTE"
 }
 
