@@ -1,0 +1,43 @@
+lcode;schluessel;name;eltern
+L0001;A;Regal A;
+L0002;B;Regal B;
+L0003;C;Regal C;
+L0004;A01;A01 – Hauptregal Reihe 1;A
+L0005;A02;A02 – Hauptregal Reihe 2;A
+L0006;A03;A03 – Hauptregal Reihe 3;A
+L0007;A04;A04 – Hauptregal Reihe 4;A
+L0008;A05;A05 – Hauptregal Reihe 5;A
+L0009;A06;A06 – Hauptregal Reihe 6;A
+L0010;A07;A07 – Hauptregal Reihe 7;A
+L0011;A08;A08 – Hauptregal Reihe 8;A
+L0012;A09;A09 – Hauptregal Reihe 9;A
+L0013;B01;B01 – Hohlbein bis Irwin;B
+L0014;B02;B02 – Jacobs bis Jungstedt;B
+L0015;B03;B03 – Kanders bis Klönne;B
+L0016;B04;B04 – Stephen King;B
+L0017;B05;B05 – Dean Koontz;B
+L0018;B06;B06 – Korn bis Larsson;B
+L0019;B07;B07 – Sarah Lark 1;B
+L0020;B08;B08 – Lark 2 bis Lind;B
+L0021;B09;B09 – Link bis Ludlum;B
+L0022;B10;B10 – Robert Ludlum 1;B
+L0023;B11;B11 – Robert Ludlum 2;B
+L0024;B12;B12 – Magin bis McMahon, McDermid 1;B
+L0025;B13;B13 – Val McDermid 1;B
+L0026;B14;B14 – Val McDermid 2 bis McFadyen;B
+L0027;B15;B15 – McFadyen bis Morrison;B
+L0028;B16;B16 – Mummert bis Neuhaus;B
+L0029;B17;B17 – Neuhaus, Nichol, Norman 1;B
+L0030;B18;B18 – Norman 2 bis Oppel;B
+L0031;B19;B19 – Oberes Zusatzfach (Kinder, Hornby u. a.);B
+L0032;C01;C01 – Adler-Olsen 1 (A-Trenner);C
+L0033;C02;C02 – Adler-Olsen 2 bis Archer;C
+L0034;C03;C03 – Archer bis Baldacci 1;C
+L0035;C04;C04 – Baldacci 2 bis Beck;C
+L0036;C05;C05 – Beckett bis Bourne;C
+L0037;C06;C06 – Burke bis Chattam, Child 1;C
+L0038;C07;C07 – Lee Child bis Clancy;C
+L0039;C08;C08 – Clancy bis Collins;C
+L0040;C09;C09 – Cleave bis Cussler;C
+L0041;C10;C10 – Cussler 2 (Regal) mit Stapel;C
+L0042;C11;C11 – Cussler Stapel (liegend);C
