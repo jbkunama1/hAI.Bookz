@@ -12,7 +12,7 @@ A01-10;A01;10;L0004;V0010;Clive Cussler / Jack Du Brul;Schlangenjagd;lesbar;9783
 A01-11;A01;11;L0004;V0011;Clive Cussler / Paul Kemprecos;Höllenschlund;lesbar;9783442369225;Höllenschlund;2008;sicher;isbn
 A01-12;A01;12;L0004;V0012;Clive Cussler / Craig Dirgo;Der goldene Buddha;lesbar;9783442361601;Der goldene Buddha;2005;sicher;isbn
 A01-13;A01;13;L0004;V0013;Clive Cussler;Tiefsee;lesbar;9783442300433;Tiefsee;1985;sicher;isbn
-A01-14;A01;14;L0004;V0014;;;nicht lesbar;;;;manuell;manuell
+A01-14;A01;14;L0004;V0014;;(Trenner);kein Buch;;;;entfernt;entfernt
 A01-15;A01;15;L0004;V0015;Clive Cussler;Inka-Gold;lesbar;9783442554904;Inka-Gold;2007;sicher;isbn
 A02-02;A02;2;L0005;V0016;Jeffery Deaver;Der Täuscher;lesbar;9783442372140;Der Täuscher;2010;sicher;isbn
 A02-03;A02;3;L0005;V0017;Jeffery Deaver;Der Insektensammler;lesbar;9783442359059;Der Insektensammler;2003;sicher;isbn
@@ -93,7 +93,7 @@ A07-02;A07;2;L0010;V0091;Tess Gerritsen;;teilweise;;;;manuell;manuell
 A07-03;A07;3;L0010;V0092;Frank Goldammer;Tausend Teufel;lesbar;9783742401939;Tausend Teufel;2017;sicher;isbn
 A07-04;A07;4;L0010;V0093;Frank Goldammer;Der Angstmann;lesbar;9783423254359;Der Angstmann;2020;sicher;isbn
 A07-05;A07;5;L0010;V0094;Frank Goldammer;Roter Rabe;lesbar;9783742406439;Roter Rabe;2018;sicher;isbn
-A07-06;A07;6;L0010;V0095;;;nicht lesbar;;;;manuell;manuell
+A07-06;A07;6;L0010;V0095;Frank Goosen;So viel Zeit;lesbar;9783453405820;So viel Zeit;2009;korrigiert;isbn
 A07-07;A07;7;L0010;V0096;John Grisham;Die Bruderschaft;lesbar;9783453720862;Die Bruderschaft;2006;sicher;isbn
 A07-08;A07;8;L0010;V0097;John Grisham;Touchdown;lesbar;9783828994300;Touchdown;2008;sicher;isbn
 A07-10;A07;10;L0010;V0098;Sophie Hannah;;teilweise;;;;manuell;manuell
@@ -101,7 +101,7 @@ A07-11;A07;11;L0010;V0099;Sophie Hannah;;teilweise;;;;manuell;manuell
 A07-12;A07;12;L0010;V0100;Sophie Hannah;;teilweise;;;;manuell;manuell
 A07-13;A07;13;L0010;V0101;Sophie Hannah;Still, still;lesbar;9783404159796;Still, still;2009;sicher;isbn
 A07-14;A07;14;L0010;V0102;Sophie Hannah;;teilweise;;;;manuell;manuell
-A07-15;A07;15;L0010;V0103;;;nicht lesbar;;;;manuell;manuell
+A07-15;A07;15;L0010;V0103;Sophie Hannah;Schattenmesser;lesbar;9783404163649;Schattenmesser;2010;korrigiert;isbn
 A07-16;A07;16;L0010;V0104;Sophie Hannah;Die Kinder (Teiltitel);lesbar;9783935984034;Scheidungsfolgen - die Kinder tragen die Last;2002;unsicher;manuell
 A08-01;A08;1;L0011;V0105;Mo Hayder;Atem;lesbar;9783442312139;Atem;2012;sicher;isbn
 A08-02;A08;2;L0011;V0106;Mo Hayder;Die Behandlung;lesbar;9783442456260;Die Behandlung;2003;sicher;isbn
@@ -379,14 +379,14 @@ B19-01;B19;1;L0031;V0377;John Boyne;Der Junge im gestreiften Pyjama;lesbar;97835
 B19-02;B19;2;L0031;V0378;Nick Hornby;About a Boy;lesbar;9783125738300;About a boy;2011;sicher;isbn
 B19-03;B19;3;L0031;V0379;Hugh Laurie;Bockmist;lesbar;9783453433243;Bockmist;2008;sicher;isbn
 B19-04;B19;4;L0031;V0380;Nick Hornby;High Fidelity;lesbar;9783426612705;High fidelity;1999;sicher;isbn
-B19-05;B19;5;L0031;V0381;;How to Draw a Chicken (Hühner zeichnen);teilweise;9783791372471;How to draw a chicken (Hühner zeichnen);2016;unsicher;manuell
+B19-05;B19;5;L0031;V0381;Jean-Vincent Sénac;How to Draw a Chicken (Hühner zeichnen);teilweise;9783791372471;How to draw a chicken (Hühner zeichnen);2016;unsicher;manuell
 B19-06;B19;6;L0031;V0382;Kosmos;Unsere Bäume;lesbar;;;;nicht gefunden;manuell
 B19-07;B19;7;L0031;V0383;Kosmos;Unsere Pilze;lesbar;;;;nicht gefunden;manuell
 B19-08;B19;8;L0031;V0384;Kosmos;Unsere Heilpflanzen;lesbar;;;;nicht gefunden;manuell
 B19-09;B19;9;L0031;V0385;Astrid Lindgren;Pippi Langstrumpf geht an Bord;lesbar;9783789114489;Pippi Langstrumpf geht an Bord;2020;sicher;isbn
 B19-10;B19;10;L0031;V0386;Jeschke / ten Cate;Daniel in der Löwengrube;lesbar;9783438040428;Daniel in der Löwengrube;2003;sicher;isbn
-B19-11;B19;11;L0031;V0387;;Mein Esel Benjamin;teilweise;9783737352338;Mein Esel Benjamin;2015;unsicher;manuell
-B19-12;B19;12;L0031;V0388;;;nicht lesbar;;;;manuell;manuell
+B19-11;B19;11;L0031;V0387;Hans Limmer;Mein Esel Benjamin;teilweise;9783737352338;Mein Esel Benjamin;2015;unsicher;manuell
+B19-12;B19;12;L0031;V0388;;(Trenner P);kein Buch;;;;entfernt;entfernt
 C01-02;C01;2;L0032;V0389;Will Adams;Wächter des Labyrinths;lesbar;9783499249402;Wächter des Labyrinths;2010;sicher;isbn
 C01-03;C01;3;L0032;V0390;Will Adams;Die Drachenflotte;lesbar;9783499258510;Die Drachenflotte;2012;sicher;isbn
 C01-04;C01;4;L0032;V0391;Jussi Adler-Olsen;Erbarmen;lesbar;9783423212625;Erbarmen;2011;sicher;isbn
@@ -407,7 +407,7 @@ C02-10;C02;10;L0033;V0405;Jeffrey Archer;Erbe und Schicksal;lesbar;9783837135909
 C02-11;C02;11;L0033;V0406;Jeffrey Archer;Im Schatten unserer Wünsche;lesbar;9783837135923;Im Schatten unserer Wünsche;2016;sicher;isbn
 C03-01;C03;1;L0034;V0407;Jeffrey Archer;Die Wege der Macht;lesbar;9783837137576;Die Wege der Macht;2017;sicher;isbn
 C03-02;C03;2;L0034;V0408;Jeffrey Archer;Triumph und Fall;lesbar;9783453471511;Triumph und Fall;;sicher;isbn
-C03-03;C03;3;L0034;V0409;;;nicht lesbar;;;;manuell;manuell
+C03-03;C03;3;L0034;V0409;;(Bilderrahmen);kein Buch;;;;entfernt;entfernt
 C03-04;C03;4;L0034;V0410;Marliese Arold;Der magische 8. Tag – Dunkles Geheimnis;lesbar;9783961290666;Dunkles Geheimnis;2018;unsicher;manuell
 C03-05;C03;5;L0034;V0411;Marliese Arold;Der magische 8. Tag – Verhängnisvoller Auftrag;lesbar;9783961290987;Verhängnisvoller Auftrag;2019;unsicher;manuell
 C03-06;C03;6;L0034;V0412;Marliese Arold;Der magische 8. Tag – Riskante Mission;lesbar;9783961291106;Riskante Mission;2019;unsicher;manuell
