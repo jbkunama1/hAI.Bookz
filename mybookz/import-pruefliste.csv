@@ -48,7 +48,7 @@ A04-06;A04;6;L0007;V0046;Joy Fielding;Am seidenen Faden;lesbar;9783442443703;Am 
 A04-07;A04;7;L0007;V0047;Joy Fielding;Schlaf nicht, wenn es dunkel wird;lesbar;9783442461738;Schlaf nicht, wenn es dunkel wird;2006;sicher;isbn
 A04-08;A04;8;L0007;V0048;Joy Fielding;Flieh, wenn du kannst;lesbar;9783442432622;Flieh, wenn du kannst;1997;sicher;isbn
 A04-09;A04;9;L0007;V0049;Joy Fielding;Das Herz des Bösen;lesbar;9783863656126;Das Herz des Bösen;2013;sicher;isbn
-A04-10;A04;10;L0007;V0050;Joy Fielding;Träume süß, mein Mädchen;lesbar;9783828988118;Träume süss, mein Mädchen;2007;unsicher;manuell
+A04-10;A04;10;L0007;V0050;Joy Fielding;Träume süß, mein Mädchen;lesbar;9783828988118;Träume süss, mein Mädchen;2007;nachgetragen;manuell
 A04-11;A04;11;L0007;V0051;Joy Fielding;Ein mörderischer Sommer;lesbar;9783426015667;Ein mörderischer Sommer;1988;sicher;isbn
 A04-12;A04;12;L0007;V0052;Joy Fielding;Lauf, Jane, lauf!;lesbar;9783442058419;Lauf, Jane, lauf!;1994;sicher;isbn
 A04-13;A04;13;L0007;V0053;Joy Fielding;Tanz, Püppchen, tanz;lesbar;9783828986114;Tanz, Püppchen, tanz;2006;sicher;isbn
@@ -66,8 +66,8 @@ A05-06;A05;6;L0008;V0064;Andreas Franz;Jung, blond, tot;lesbar;9783868007602;Jun
 A05-07;A05;7;L0008;V0065;Andreas Franz;Teuflische Versprechen;lesbar;9783426511480;Teuflische Versprechen;2011;sicher;isbn
 A05-08;A05;8;L0008;V0066;Andreas Franz / Daniel Holbe;Die Hyäne;lesbar;9783955699420;Die Hyäne;2016;sicher;isbn
 A05-09;A05;9;L0008;V0067;Cornelia Funke;Drachenreiter;lesbar;9783981653953;Drachenreiter;2020;sicher;isbn
-A05-10;A05;10;L0008;V0068;Cornelia Funke;Die Feder eines Greifs;lesbar;9783791500119;Drachenreiter - die Feder eines Greifs;2016;unsicher;manuell
-A05-12;A05;12;L0008;V0069;Jostein Gaarder;Sofies Welt;lesbar;9783867173872;Sofies Welt;2009;sicher;isbn
+A05-10;A05;10;L0008;V0068;Cornelia Funke;Die Feder eines Greifs;lesbar;9783791500119;Drachenreiter - die Feder eines Greifs;2016;nachgetragen;manuell
+A05-12;A05;12;L0008;V0069;Jostein Gaarder;Sofies Welt;lesbar;9783423624213;Sofies Welt;2009;sicher;isbn
 A05-13;A05;13;L0008;V0070;A. D. Garrett;Schnittmuster;lesbar;9783442480395;Schnittmuster;2014;sicher;isbn
 A05-14;A05;14;L0008;V0071;Carin Gerhardsen;Und raus bist du;lesbar;9783404165933;Und raus bist du;2011;sicher;isbn
 A05-15;A05;15;L0008;V0072;David Gibbins;Mission: Atlantis;lesbar;9783442362752;Mission: Atlantis;2005;sicher;isbn
@@ -90,9 +90,9 @@ A06-15;A06;15;L0009;V0088;Tess Gerritsen;Blutmale;lesbar;9783828991989;Blutmale;
 A06-16;A06;16;L0009;V0089;Tess Gerritsen;Abendruh;lesbar;9783442374830;Abendruh;2014;sicher;isbn
 A07-01;A07;1;L0010;V0090;Tess Gerritsen;;teilweise;;;;manuell;manuell
 A07-02;A07;2;L0010;V0091;Tess Gerritsen;;teilweise;;;;manuell;manuell
-A07-03;A07;3;L0010;V0092;Frank Goldammer;Tausend Teufel;lesbar;9783742401939;Tausend Teufel;2017;sicher;isbn
+A07-03;A07;3;L0010;V0092;Frank Goldammer;Tausend Teufel;lesbar;9783423261708;Tausend Teufel;2017;sicher;isbn
 A07-04;A07;4;L0010;V0093;Frank Goldammer;Der Angstmann;lesbar;9783423254359;Der Angstmann;2020;sicher;isbn
-A07-05;A07;5;L0010;V0094;Frank Goldammer;Roter Rabe;lesbar;9783742406439;Roter Rabe;2018;sicher;isbn
+A07-05;A07;5;L0010;V0094;Frank Goldammer;Roter Rabe;lesbar;9783423262095;Roter Rabe;2018;sicher;isbn
 A07-06;A07;6;L0010;V0095;Frank Goosen;So viel Zeit;lesbar;9783453405820;So viel Zeit;2009;korrigiert;isbn
 A07-07;A07;7;L0010;V0096;John Grisham;Die Bruderschaft;lesbar;9783453720862;Die Bruderschaft;2006;sicher;isbn
 A07-08;A07;8;L0010;V0097;John Grisham;Touchdown;lesbar;9783828994300;Touchdown;2008;sicher;isbn
@@ -126,8 +126,8 @@ A09-03;A09;3;L0012;V0124;Jody Hedlund;Was es zu beschützen gilt;lesbar;97839636
 A09-04;A09;4;L0012;V0125;Jody Hedlund;Bevor ich dich traf;lesbar;9783963621925;Bevor ich dich traf;2021;sicher;isbn
 A09-05;A09;5;L0012;V0126;Jody Hedlund;Bevor ich mein Herz in deine Hände lege;lesbar;9783963622182;Bevor ich mein Herz in deine Hände lege;2021;sicher;isbn
 A09-06;A09;6;L0012;V0127;Mirja Hein;Australia – Goldzeit;lesbar;;;;nicht gefunden;manuell
-A09-07;A09;7;L0012;V0128;Mirja Hein;Australia – Eukalyptusfeuer;lesbar;9783802595691;Eukalyptusfeuer;2015;unsicher;manuell
-A09-08;A09;8;L0012;V0129;Mirja Hein;Australia – Traumgesang;lesbar;9783802595707;Traumgesang;2016;unsicher;manuell
+A09-07;A09;7;L0012;V0128;Mirja Hein;Australia – Eukalyptusfeuer;lesbar;9783802595691;Eukalyptusfeuer;2015;nachgetragen;manuell
+A09-08;A09;8;L0012;V0129;Mirja Hein;Australia – Traumgesang;lesbar;9783802595707;Traumgesang;2016;nachgetragen;manuell
 A09-09;A09;9;L0012;V0130;James Herbert;Besessen;lesbar;9783453051775;Besessen;1991;sicher;isbn
 A09-10;A09;10;L0012;V0131;James Herbert;Unheil;lesbar;9783453036765;Unheil;1990;sicher;isbn
 A09-11;A09;11;L0012;V0132;James Herbert;Todeskralle;lesbar;9783453045415;Todeskralle;1990;sicher;isbn
@@ -157,8 +157,8 @@ B02-02;B02;2;L0014;V0155;Anna Jacobs;Töchter der Insel – In den Träumen die 
 B02-03;B02;3;L0014;V0156;Anna Jacobs;Töchter der Insel – In der Ferne die Hoffnung;lesbar;;;;nicht gefunden;manuell
 B02-04;B02;4;L0014;V0157;Anna Jacobs;Töchter der Insel – In der Weite das Glück;lesbar;;;;nicht gefunden;manuell
 B02-05;B02;5;L0014;V0158;Anna Jacobs;Der Dorfladen;lesbar;9783734109638;Der Dorfladen - Wie das Schicksal spielt;2027;sicher;isbn
-B02-06;B02;6;L0014;V0159;Anna Jacobs;Der Dorfladen – Was das Leben verspricht;lesbar;9783734109621;Was das Leben verspricht;2026;unsicher;manuell
-B02-07;B02;7;L0014;V0160;Anna Jacobs;Der Dorfladen – Wie das Schicksal spielt;lesbar;9783764508470;Wie das Schicksal spielt;2025;unsicher;manuell
+B02-06;B02;6;L0014;V0159;Anna Jacobs;Der Dorfladen – Was das Leben verspricht;lesbar;9783734109621;Was das Leben verspricht;2026;nachgetragen;manuell
+B02-07;B02;7;L0014;V0160;Anna Jacobs;Der Dorfladen – Wie das Schicksal spielt;lesbar;9783764508470;Wie das Schicksal spielt;2025;nachgetragen;manuell
 B02-08;B02;8;L0014;V0161;Lena Johansson;Niederegger – Der Traum vom edlen Genuss;lesbar;;;;nicht gefunden;manuell
 B02-09;B02;9;L0014;V0162;Katherine John;Leblos;lesbar;9783499248559;Leblos;2009;sicher;isbn
 B02-10;B02;10;L0014;V0163;Juris Jurjevics;Der Trudeau Vektor;lesbar;9783548264349;Der Trudeau Vektor;2006;sicher;isbn
@@ -223,7 +223,7 @@ B05-17;B05;17;L0017;V0221;Dean Koontz;Blutvertrag;lesbar;9783453433403;Blutvertr
 B05-18;B05;18;L0017;V0222;Dean Koontz;Irrsinn;lesbar;9783453020351;Irrsinn;2007;sicher;isbn
 B05-19;B05;19;L0017;V0223;Dean Koontz;Der Wächter;lesbar;9783453431997;Der Wächter;2006;sicher;isbn
 B05-20;B05;20;L0017;V0224;Dean Koontz;Todeszeit;lesbar;9783453265523;Todeszeit;2008;sicher;isbn
-B06-01;B06;1;L0018;V0225;Carmen Korn;Zeiten des Aufbruchs;lesbar;9783837141757;Zeiten des Aufbruchs;2018;sicher;isbn
+B06-01;B06;1;L0018;V0225;Carmen Korn;Zeiten des Aufbruchs;lesbar;9783499272141;Zeiten des Aufbruchs;2018;sicher;isbn
 B06-02;B06;2;L0018;V0226;Carmen Korn;Töchter einer neuen Zeit;lesbar;9788893253376;Figlie di una nuova era;2018;unsicher;manuell
 B06-03;B06;3;L0018;V0227;Iris Krumbiegel;Heiße Sonne;lesbar;;;;nicht gefunden;manuell
 B06-04;B06;4;L0018;V0228;Iris Krumbiegel;Kalter Mond;lesbar;;;;nicht gefunden;manuell
@@ -239,18 +239,18 @@ B07-03;B07;3;L0019;V0237;Sarah Lark;Im Schatten des Kauribaums;lesbar;9783963770
 B07-04;B07;4;L0019;V0238;Sarah Lark;Die Tränen der Maori-Göttin;lesbar;9783863655075;Die Tränen der Maori-Göttin;2013;sicher;isbn
 B07-05;B07;5;L0019;V0239;Sarah Lark;Die Insel der tausend Quellen;lesbar;9788498729375;La isla de las mil fuentes;2014;unsicher;manuell
 B07-06;B07;6;L0019;V0240;Sarah Lark;Die Insel der roten Mangroven;lesbar;9783404169764;Die Insel der roten Mangroven;2014;sicher;isbn
-B07-07;B07;7;L0019;V0241;Sarah Lark;Unter fernen Himmeln;lesbar;9783785752340;Unter fernen Himmeln;2016;sicher;isbn
+B07-07;B07;7;L0019;V0241;Sarah Lark;Unter fernen Himmeln;lesbar;9783404177158;Unter fernen Himmeln;2016;sicher;isbn
 B07-08;B07;8;L0019;V0242;Sarah Lark;Das Geheimnis des Winterhauses;lesbar;9783431040791;Das Geheimnis des Winterhauses;2017;sicher;isbn
 B07-09;B07;9;L0019;V0243;Sarah Lark;Die Zeit der Feuerblüten;lesbar;9783404170883;Die Zeit der Feuerblüten;2015;sicher;isbn
 B07-10;B07;10;L0019;V0244;Sarah Lark;Der Klang des Muschelhorns;lesbar;9783404173037;Der Klang des Muschelhorns;2016;sicher;isbn
 B07-11;B07;11;L0019;V0245;Sarah Lark;Die Legende des Feuerberges;lesbar;9783785725368;Die Legende des Feuerberges;2015;sicher;isbn
-B07-12;B07;12;L0019;V0246;Sarah Lark;Die Tierärztin – Große Träume;lesbar;9783785727331;Große Träume;2021;unsicher;manuell
-B07-13;B07;13;L0019;V0247;Sarah Lark;Die Tierärztin – Voller Hoffnung;lesbar;9783785727492;Voller Hoffnung;2021;unsicher;manuell
+B07-12;B07;12;L0019;V0246;Sarah Lark;Die Tierärztin – Große Träume;lesbar;9783785727331;Große Träume;2021;nachgetragen;manuell
+B07-13;B07;13;L0019;V0247;Sarah Lark;Die Tierärztin – Voller Hoffnung;lesbar;9783785727492;Voller Hoffnung;2021;nachgetragen;manuell
 B07-14;B07;14;L0019;V0248;Sarah Lark;Die Tierärztin – Mutige Wege;lesbar;9789026171864;Een moedig besluit;2023;unsicher;manuell
 B07-15;B07;15;L0019;V0249;Sarah Lark;Schicksalssterne;lesbar;9783785726822;Schicksalssterne;2020;sicher;isbn
 B08-01;B08;1;L0020;V0250;Sarah Lark;Wo der Tag beginnt;lesbar;9783785726433;Wo der Tag beginnt;2019;sicher;isbn
 B08-02;B08;2;L0020;V0251;Sarah Lark;Das Jahr der Delfine;lesbar;9783431039672;Das Jahr der Delfine;2016;sicher;isbn
-B08-03;B08;3;L0020;V0252;Sarah Lark;Himmelsstürmerinnen – Wir greifen nach den Sternen;lesbar;9783785785706;Himmelsstürmerinnen;2024;sicher;isbn
+B08-03;B08;3;L0020;V0252;Sarah Lark;Himmelsstürmerinnen – Wir greifen nach den Sternen;lesbar;9783785700471;Himmelsstürmerinnen;2024;sicher;isbn
 B08-04;B08;4;L0020;V0253;Sarah Lark;Tanz der Ahornblätter;lesbar;9789026187414;Dans van de bladeren;2026;unsicher;manuell
 B08-05;B08;5;L0020;V0254;Martin Langfield;Dämonium;lesbar;9783442367931;Dämonium;2007;sicher;isbn
 B08-06;B08;6;L0020;V0255;Anne Lauren;Sterne über Tauranga;lesbar;;;;nicht gefunden;manuell
@@ -351,14 +351,14 @@ B16-05;B16;5;L0028;V0349;Wendy Morgan;Schlafe sanft und ewiglich;lesbar;97834041
 B16-06;B16;6;L0028;V0350;Wendy Morgan;Aus dunklem Blut;lesbar;9783404156894;Aus dunklem Blut;2007;sicher;isbn
 B16-07;B16;7;L0028;V0351;Wendy Morgan;Bis der Tod uns eint;lesbar;9783404162963;Bis der Tod uns eint;2009;sicher;isbn
 B16-09;B16;9;L0028;V0352;Nele Neuhaus;Unter Haien;lesbar;9783865821409;Unter Haien;2005;sicher;isbn
-B16-10;B16;10;L0028;V0353;Nele Neuhaus;Mordsfreunde;lesbar;9783869092638;Mordsfreunde;2019;sicher;isbn
+B16-10;B16;10;L0028;V0353;Nele Neuhaus;Mordsfreunde;lesbar;9783548287423;Mordsfreunde;2019;sicher;isbn
 B16-11;B16;11;L0028;V0354;Nele Neuhaus;Eine unbeliebte Frau;lesbar;9783956393143;Eine unbeliebte Frau;2017;sicher;isbn
 B17-01;B17;1;L0029;V0355;Nele Neuhaus;Sommer der Wahrheit;lesbar;9783548285610;Sommer der Wahrheit;2014;sicher;isbn
 B17-02;B17;2;L0029;V0356;Nele Neuhaus;Straße nach Nirgendwo;lesbar;9783844911909;Straße nach Nirgendwo (Sheridan-Grant-Serie 2);2015;sicher;isbn
-B17-03;B17;3;L0029;V0357;Nele Neuhaus;Zeiten des Sturms;lesbar;9783957130723;Zeiten des Sturms;2020;sicher;isbn
+B17-03;B17;3;L0029;V0357;Nele Neuhaus;Zeiten des Sturms;lesbar;9783864931246;Zeiten des Sturms;2020;sicher;isbn
 B17-04;B17;4;L0029;V0358;James W. Nichol;Ausgesetzt;lesbar;9783426628287;Ausgesetzt;2005;sicher;isbn
 B17-05;B17;5;L0029;V0359;James W. Nichol;Verachtet;lesbar;9783442464180;Verachtet;2007;sicher;isbn
-B17-06;B17;6;L0029;V0360;Hilary Norman;… und dann bist du tot;lesbar;9783404144471;Und dann bist du tot;;unsicher;manuell
+B17-06;B17;6;L0029;V0360;Hilary Norman;… und dann bist du tot;lesbar;9783404144471;Und dann bist du tot;;nachgetragen;manuell
 B17-07;B17;7;L0029;V0361;Hilary Norman;Böses Blut;lesbar;9783404148790;Böses Blut;2003;sicher;isbn
 B17-08;B17;8;L0029;V0362;Hilary Norman;Zwanghafte Gier;lesbar;9783404156993;Zwanghafte Gier;2007;sicher;isbn
 B17-09;B17;9;L0029;V0363;Hilary Norman;Teuflische List;lesbar;9783404155156;Teuflische List;2006;sicher;isbn
@@ -379,13 +379,13 @@ B19-01;B19;1;L0031;V0377;John Boyne;Der Junge im gestreiften Pyjama;lesbar;97835
 B19-02;B19;2;L0031;V0378;Nick Hornby;About a Boy;lesbar;9783125738300;About a boy;2011;sicher;isbn
 B19-03;B19;3;L0031;V0379;Hugh Laurie;Bockmist;lesbar;9783453433243;Bockmist;2008;sicher;isbn
 B19-04;B19;4;L0031;V0380;Nick Hornby;High Fidelity;lesbar;9783426612705;High fidelity;1999;sicher;isbn
-B19-05;B19;5;L0031;V0381;Jean-Vincent Sénac;How to Draw a Chicken (Hühner zeichnen);teilweise;9783791372471;How to draw a chicken (Hühner zeichnen);2016;unsicher;manuell
+B19-05;B19;5;L0031;V0381;Jean-Vincent Sénac;How to Draw a Chicken (Hühner zeichnen);teilweise;9783791372471;How to draw a chicken (Hühner zeichnen);2016;nachgetragen;manuell
 B19-06;B19;6;L0031;V0382;Kosmos;Unsere Bäume;lesbar;;;;nicht gefunden;manuell
 B19-07;B19;7;L0031;V0383;Kosmos;Unsere Pilze;lesbar;;;;nicht gefunden;manuell
 B19-08;B19;8;L0031;V0384;Kosmos;Unsere Heilpflanzen;lesbar;;;;nicht gefunden;manuell
 B19-09;B19;9;L0031;V0385;Astrid Lindgren;Pippi Langstrumpf geht an Bord;lesbar;9783789114489;Pippi Langstrumpf geht an Bord;2020;sicher;isbn
 B19-10;B19;10;L0031;V0386;Jeschke / ten Cate;Daniel in der Löwengrube;lesbar;9783438040428;Daniel in der Löwengrube;2003;sicher;isbn
-B19-11;B19;11;L0031;V0387;Hans Limmer;Mein Esel Benjamin;teilweise;9783737352338;Mein Esel Benjamin;2015;unsicher;manuell
+B19-11;B19;11;L0031;V0387;Hans Limmer;Mein Esel Benjamin;teilweise;9783737352338;Mein Esel Benjamin;2015;nachgetragen;manuell
 B19-12;B19;12;L0031;V0388;;(Trenner P);kein Buch;;;;entfernt;entfernt
 C01-02;C01;2;L0032;V0389;Will Adams;Wächter des Labyrinths;lesbar;9783499249402;Wächter des Labyrinths;2010;sicher;isbn
 C01-03;C01;3;L0032;V0390;Will Adams;Die Drachenflotte;lesbar;9783499258510;Die Drachenflotte;2012;sicher;isbn
@@ -398,21 +398,21 @@ C02-01;C02;1;L0033;V0396;Peter Boxall;1001 Bücher, die Sie lesen sollten, bevor
 C02-02;C02;2;L0033;V0397;Jussi Adler-Olsen;Verheißung;lesbar;9783959730099;Verheißung ;2015;sicher;isbn
 C02-03;C02;3;L0033;V0398;Jussi Adler-Olsen;Das Alphabethaus;lesbar;9783423248945;Das Alphabethaus;2012;sicher;isbn
 C02-04;C02;4;L0033;V0399;Jussi Adler-Olsen;Selfies;lesbar;9783959736732;Selfies;2017;sicher;isbn
-C02-05;C02;5;L0033;V0400;Jussi Adler-Olsen;Opfer 2117;lesbar;9783742412850;Opfer 2117;2019;sicher;isbn
-C02-06;C02;6;L0033;V0401;Jussi Adler-Olsen;Natrium Chlorid;lesbar;9783742420435;Natrium Chlorid;2021;sicher;isbn
+C02-05;C02;5;L0033;V0400;Jussi Adler-Olsen;Opfer 2117;lesbar;9783423282109;Opfer 2117;2019;sicher;isbn
+C02-06;C02;6;L0033;V0401;Jussi Adler-Olsen;Natrium Chlorid;lesbar;9783423282802;Natrium Chlorid;2021;sicher;isbn
 C02-07;C02;7;L0033;V0402;Salman Ansari;Rettet die Neugier!;lesbar;9783810501929;Rettet die Neugier!;2013;sicher;isbn
 C02-08;C02;8;L0033;V0403;Jeffrey Archer;Spiel der Zeit;lesbar;9783837135862;Spiel der Zeit;2016;sicher;isbn
 C02-09;C02;9;L0033;V0404;Jeffrey Archer;Das Vermächtnis des Vaters;lesbar;9783837135886;Das Vermächtnis des Vaters;2016;sicher;isbn
-C02-10;C02;10;L0033;V0405;Jeffrey Archer;Erbe und Schicksal;lesbar;9783837135909;Erbe und Schicksal;2016;sicher;isbn
-C02-11;C02;11;L0033;V0406;Jeffrey Archer;Im Schatten unserer Wünsche;lesbar;9783837135923;Im Schatten unserer Wünsche;2016;sicher;isbn
+C02-10;C02;10;L0033;V0405;Jeffrey Archer;Erbe und Schicksal;lesbar;9783453471368;Erbe und Schicksal;2016;sicher;isbn
+C02-11;C02;11;L0033;V0406;Jeffrey Archer;Im Schatten unserer Wünsche;lesbar;9783453419919;Im Schatten unserer Wünsche;2016;sicher;isbn
 C03-01;C03;1;L0034;V0407;Jeffrey Archer;Die Wege der Macht;lesbar;9783837137576;Die Wege der Macht;2017;sicher;isbn
 C03-02;C03;2;L0034;V0408;Jeffrey Archer;Triumph und Fall;lesbar;9783453471511;Triumph und Fall;;sicher;isbn
 C03-03;C03;3;L0034;V0409;;(Bilderrahmen);kein Buch;;;;entfernt;entfernt
-C03-04;C03;4;L0034;V0410;Marliese Arold;Der magische 8. Tag – Dunkles Geheimnis;lesbar;9783961290666;Dunkles Geheimnis;2018;unsicher;manuell
-C03-05;C03;5;L0034;V0411;Marliese Arold;Der magische 8. Tag – Verhängnisvoller Auftrag;lesbar;9783961290987;Verhängnisvoller Auftrag;2019;unsicher;manuell
-C03-06;C03;6;L0034;V0412;Marliese Arold;Der magische 8. Tag – Riskante Mission;lesbar;9783961291106;Riskante Mission;2019;unsicher;manuell
-C03-07;C03;7;L0034;V0413;Marliese Arold;Der magische 8. Tag – Verborgene Kräfte;lesbar;9783961290420;Verborgene Kräfte;2018;unsicher;manuell
-C03-08;C03;8;L0034;V0414;Isabelle Auerbach;Kriegen Eisbären eine Gänsehaut?;lesbar;9783548368054;Kriegen Eisbären eine Gänsehaut?;;unsicher;manuell
+C03-04;C03;4;L0034;V0410;Marliese Arold;Der magische 8. Tag – Dunkles Geheimnis;lesbar;9783961290666;Dunkles Geheimnis;2018;nachgetragen;manuell
+C03-05;C03;5;L0034;V0411;Marliese Arold;Der magische 8. Tag – Verhängnisvoller Auftrag;lesbar;9783961290987;Verhängnisvoller Auftrag;2019;nachgetragen;manuell
+C03-06;C03;6;L0034;V0412;Marliese Arold;Der magische 8. Tag – Riskante Mission;lesbar;9783961291106;Riskante Mission;2019;nachgetragen;manuell
+C03-07;C03;7;L0034;V0413;Marliese Arold;Der magische 8. Tag – Verborgene Kräfte;lesbar;9783961290420;Verborgene Kräfte;2018;nachgetragen;manuell
+C03-08;C03;8;L0034;V0414;Isabelle Auerbach;Kriegen Eisbären eine Gänsehaut?;lesbar;9783548368054;Kriegen Eisbären eine Gänsehaut?;;nachgetragen;manuell
 C03-10;C03;10;L0034;V0415;Mina Baites;Die silberne Spieldose;lesbar;9781477824511;Die silberne Spieldose;2017;sicher;isbn
 C03-11;C03;11;L0034;V0416;Frank Baer;Die Magermilchbande;lesbar;9783596251674;Die Magermilchbande;1983;sicher;isbn
 C03-12;C03;12;L0034;V0417;David Baldacci;Bis zum letzten Atemzug;lesbar;9783404165537;Bis zum letzten Atemzug;2011;sicher;isbn
@@ -433,7 +433,7 @@ C04-08;C04;8;L0035;V0431;David Baldacci;Eingeholt;lesbar;9783453273450;Eingeholt
 C04-09;C04;9;L0035;V0432;Laura Baldini;Aspergers Schüler;lesbar;9783492071857;Aspergers Schüler;2023;sicher;isbn
 C04-10;C04;10;L0035;V0433;Clive Barker;Das vierte Buch des Blutes;lesbar;;;;nicht gefunden;manuell
 C04-11;C04;11;L0035;V0434;Clive Barker;Das sechste Buch des Blutes;lesbar;;;;nicht gefunden;manuell
-C04-12;C04;12;L0035;V0435;Clive Barker;Das fünfte Buch des Blutes;lesbar;9783426192573;Das fünfte Buch des Blutes;;unsicher;manuell
+C04-12;C04;12;L0035;V0435;Clive Barker;Das fünfte Buch des Blutes;lesbar;9783426192573;Das fünfte Buch des Blutes;;nachgetragen;manuell
 C04-13;C04;13;L0035;V0436;Clive Barker;Das erste und das zweite Buch des Blutes;lesbar;9783426700143;Das erste und das zweite Buch des Blutes;1994;sicher;isbn
 C04-14;C04;14;L0035;V0437;Clive Barker;Coldheart Canyon;lesbar;9783453879591;Coldheart Canyon;2004;sicher;isbn
 C04-15;C04;15;L0035;V0438;Clive Barker;Spiel des Verderbens;lesbar;9783426018002;Spiel des Verderbens;1987;sicher;isbn
@@ -494,7 +494,7 @@ C07-17;C07;17;L0038;V0492;Tom Clancy;Red Rabbit;lesbar;9783453877504;Red rabbit;
 C08-01;C08;1;L0039;V0493;Tom Clancy;Im Zeichen des Drachen;lesbar;9783453198876;Im Zeichen des Drachen;2002;sicher;isbn
 C08-02;C08;2;L0039;V0494;Tom Clancy;Das Echo aller Furcht;lesbar;9783442426089;Das Echo aller Furcht;1994;sicher;isbn
 C08-03;C08;3;L0039;V0495;Tom Clancy / Steve Pieczenik;Ausnahmezustand;lesbar;9783453161108;Tom Clancy's OP-Center;2000;unsicher;manuell
-C08-04;C08;4;L0039;V0496;Tom Clancy;Im Sturm;lesbar;9783442098248;Im Sturm;;unsicher;manuell
+C08-04;C08;4;L0039;V0496;Tom Clancy;Im Sturm;lesbar;9783442098248;Im Sturm;;nachgetragen;manuell
 C08-05;C08;5;L0039;V0497;Tom Clancy;Der Kardinal im Kreml;lesbar;9783442098668;Der Kardinal im Kreml;1991;sicher;isbn
 C08-06;C08;6;L0039;V0498;Tom Clancy / Steve Pieczenik;Netforce – Die Attacke;lesbar;;;;nicht gefunden;manuell
 C08-07;C08;7;L0039;V0499;Tom Clancy;Dead or Alive;lesbar;9783453436435;Dead or Alive;2012;sicher;isbn
@@ -502,10 +502,10 @@ C08-08;C08;8;L0039;V0500;Tom Clancy;Der Schattenkrieg;lesbar;9783442098804;Der S
 C08-09;C08;9;L0039;V0501;Tom Clancy;Im Auge des Tigers;lesbar;9783453430129;Im Auge des Tigers;2005;sicher;isbn
 C08-10;C08;10;L0039;V0502;Tom Clancy;Gnadenlos;lesbar;9783453099524;Gnadenlos;1996;sicher;isbn
 C08-11;C08;11;L0039;V0503;Tom Clancy;Operation Rainbow;lesbar;9783453171862;Operation Rainbow;2000;sicher;isbn
-C08-12;C08;12;L0039;V0504;Harlan Coben;Ich schweige für dich;lesbar;9783844521191;Ich schweige für dich;2016;sicher;isbn
+C08-12;C08;12;L0039;V0504;Harlan Coben;Ich schweige für dich;lesbar;9783442487080;Ich schweige für dich;2016;sicher;isbn
 C08-13;C08;13;L0039;V0505;Suzanne Collins;Die Tribute von Panem – Gefährliche Liebe;lesbar;9783789132315;Die Tribute von Panem;2013;sicher;isbn
 C08-14;C08;14;L0039;V0506;Suzanne Collins;Die Tribute von Panem – Flammender Zorn;lesbar;9783841501363;Die Tribute von Panem;2015;sicher;isbn
-C08-15;C08;15;L0039;V0507;Suzanne Collins;Die Tribute von Panem – Tödliche Spiele;lesbar;9783837306828;Die Tribute von Panem;2013;sicher;isbn
+C08-15;C08;15;L0039;V0507;Suzanne Collins;Die Tribute von Panem – Tödliche Spiele;lesbar;9783789121272;Die Tribute von Panem;2013;sicher;isbn
 C09-01;C09;1;L0040;V0508;Paul Cleave;;teilweise;;;;manuell;manuell
 C09-02;C09;2;L0040;V0509;Paul Cleave;Das Haus des Todes;lesbar;9783453436954;Das Haus des Todes;2012;sicher;isbn
 C09-03;C09;3;L0040;V0510;Glenn Cooper;Der siebte Sohn;lesbar;9783499249297;Der siebte Sohn;2010;sicher;isbn
