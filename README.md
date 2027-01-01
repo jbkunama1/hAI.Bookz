@@ -1,5 +1,7 @@
 # 📚 hAI.Bookz
 
+<p align="center"><img src="bibli_i.png" alt="hAI.Bookz Logo" width="220"></p>
+
 ![Docker](https://img.shields.io/badge/Docker-Portainer--Stack-2496ED?logo=docker&logoColor=white)
 ![Upstream](https://img.shields.io/badge/Upstream-mybibli-8A2BE2)
 ![Lizenz](https://img.shields.io/badge/Lizenz-AGPL--3.0-blue)
