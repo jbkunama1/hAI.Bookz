@@ -31,7 +31,7 @@ services:
       HOST: 0.0.0.0
       PORT: "8080"
       MYBIBLI_LOG_LEVEL: info
-      MYBIBLI_COOKIE_SECURE: ${MYBIBLI_COOKIE_SECURE:-false}
+      MYBIBLI_COOKIE_SECURE: "true"   # fest: Zugriff über HTTPS (bookz.arbeitermili.eu)
       MYBIBLI_MCP_ALLOWED_HOSTS: ${MYBIBLI_MCP_ALLOWED_HOSTS:-}
     volumes:
       - /opt/hai-bookz/covers:/app/covers
