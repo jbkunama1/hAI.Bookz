@@ -1,0 +1,3713 @@
+{
+ "schema_version": "3",
+ "sprache": "de",
+ "erstellt": "2027-01-01",
+ "hinweise": [
+  "Nur die neuen Bretter D01–D09 (Erwachsene) und E01–E13 (Kinder-, Jugend- und Sachbücher) aus den Fotos 1000096495–1000096540.",
+  "Position = von links nach rechts innerhalb eines Bretts. Trenner-Position = Stelle vor dem Buch mit dieser Nummer.",
+  "Echte Doppelexemplare: Reilly „Die Offensive“ (2×), Thiemeyer „Reptilia“ (2×), „Der kleine Vampir 1“ (2 Ausgaben), Max und Moritz (2 Ausgaben), Die drei ??? Kids Band 1 (2 Ausgaben).",
+  "Überlappende Fotos dedupliziert. Reihenfolge der Bretter nach Alphabet bzw. Fotozusammenhang, vertikale Reihenfolge nicht gesichert."
+ ],
+ "statistik": {
+  "buecher": 427,
+  "vollstaendig": 400,
+  "unvollstaendig": 27,
+  "trenner": 3
+ },
+ "bretter": [
+  {
+   "id": "D01",
+   "label": "Pepper bis Pötzsch (Henkerstochter)",
+   "quelle": "1000096495; 1000096496; 1000096497",
+   "hinweis": "Bilderrahmen zwischen Pepper und Peters; Keramik-/Plüschaffe zwischen König der Bettler und Teufel von Bamberg."
+  },
+  {
+   "id": "D02",
+   "label": "Pötzsch bis Preston/Child",
+   "quelle": "1000096498; 1000096499; 1000096500",
+   "hinweis": null
+  },
+  {
+   "id": "D03",
+   "label": "Preston bis Thiemeyer (mit Reilly)",
+   "quelle": "1000096501; 1000096502; 1000096503",
+   "hinweis": "Bilderrahmen/Spiegel links von Darkness."
+  },
+  {
+   "id": "D04",
+   "label": "Regener bis Rose (mit R-Trenner)",
+   "quelle": "1000096504; 1000096505; 1000096506",
+   "hinweis": "Blauer Bilderrahmen zwischen Robinson und Rollins."
+  },
+  {
+   "id": "D05",
+   "label": "Karen Rose (Fortsetzung)",
+   "quelle": "1000096507",
+   "hinweis": null
+  },
+  {
+   "id": "D06",
+   "label": "Sandberg bis Schmitt-Kilian (mit S-Trenner)",
+   "quelle": "1000096508; 1000096509",
+   "hinweis": null
+  },
+  {
+   "id": "D07",
+   "label": "Shaw bis Slaughter",
+   "quelle": "1000096510; 1000096511; 1000096512",
+   "hinweis": "Tonfigur zwischen Shaw und Doctor Fine; Bilderrahmen mit Katze zwischen Sigler und Straub."
+  },
+  {
+   "id": "D08",
+   "label": "Slaughter und Anne Stern",
+   "quelle": "1000096513; 1000096514",
+   "hinweis": "Keramikfigur zwischen Die gute Tochter und Fräulein Gold."
+  },
+  {
+   "id": "D09",
+   "label": "Winterberg bis Zweig (mit XYZ-Trenner)",
+   "quelle": "1000096515",
+   "hinweis": null
+  },
+  {
+   "id": "E01",
+   "label": "Kinderbücher: Level 4, Kinder-Detebe, Wunschpunsch bis Drei ??? Kids",
+   "quelle": "1000096521; 1000096522; 1000096523; 1000096524",
+   "hinweis": "Kinderschuhe und Spinnen-Heft zwischen Viorst und Drei ??? Kids. Babar-/Detebe-Gruppe ist eng gestapelt und nur teilweise lesbar."
+  },
+  {
+   "id": "E02",
+   "label": "Süddeutsche Zeitung Junge Bibliothek, Bände 1–44",
+   "quelle": "1000096516; 1000096517; 1000096518",
+   "hinweis": null
+  },
+  {
+   "id": "E03",
+   "label": "SZ Junge Bibliothek 45–50 und Weldin",
+   "quelle": "1000096520",
+   "hinweis": "Fotorahmen mit Kinderporträt und Rabe-Plüsch daneben; darunter „Der große Krimispaß“."
+  },
+  {
+   "id": "E04",
+   "label": "Brezina Tiger-Team",
+   "quelle": "1000096519",
+   "hinweis": "Bände 3, 4, 7 (blau) sind die älteren Superfall-Ausgaben."
+  },
+  {
+   "id": "E05",
+   "label": "Fantasy, Naturführer, Disney-Taschenbücher bis Douglas Adams",
+   "quelle": "1000096533; 1000096534; 1000096535",
+   "hinweis": null
+  },
+  {
+   "id": "E06",
+   "label": "Gregs Tagebuch",
+   "quelle": "1000096532",
+   "hinweis": null
+  },
+  {
+   "id": "E07",
+   "label": "Mattis, Der kleine Vampir, Erin Hunter",
+   "quelle": "1000096528; 1000096529; 1000096530",
+   "hinweis": "Rosa Bastelpapier mit Stern (kein Buch) hinter Mattis; „Meine Märchen Vorlesekarten“ (Schachtel) zwischen Vampir und Chloe Neill."
+  },
+  {
+   "id": "E08",
+   "label": "Einzelbrett: Spiele und Level 4",
+   "quelle": "1000096531",
+   "hinweis": "Spielzeugauto (Brio) links daneben."
+  },
+  {
+   "id": "E09",
+   "label": "Kästner/Dressler und dtv junior",
+   "quelle": "1000096527",
+   "hinweis": "Kinderschuh rechts neben O'Dell."
+  },
+  {
+   "id": "E10",
+   "label": "Rätsel, Schwab, Kästner bis Lindgren",
+   "quelle": "1000096525; 1000096526",
+   "hinweis": "Kinderstiefel links neben 365 Rätsel."
+  },
+  {
+   "id": "E11",
+   "label": "Bitte nicht öffnen bis Für Hund und Katz",
+   "quelle": "1000096536; 1000096537; 1000096538",
+   "hinweis": "Steiff-Teddy steht im Buch „Fünfter sein“."
+  },
+  {
+   "id": "E12",
+   "label": "Elmar, Sagen, Katzenbücher, Reclam",
+   "quelle": "1000096540",
+   "hinweis": null
+  },
+  {
+   "id": "E13",
+   "label": "Sachbücher, Ratgeber, Schwab",
+   "quelle": "1000096539",
+   "hinweis": "Grünes Fußball-Kissen rechts neben Schwab."
+  }
+ ],
+ "trenner": [
+  {
+   "brett": "D04",
+   "position": 1,
+   "buchstabe": "R",
+   "hinweis": "Holzblock als Alphabet-Trenner (mit „RAWR“-Drachen)",
+   "bild": "trenner_R.jpg"
+  },
+  {
+   "brett": "D06",
+   "position": 1,
+   "buchstabe": "S",
+   "hinweis": "Holzblock als Alphabet-Trenner (mit Biene und Schlange)",
+   "bild": "trenner_S.jpg"
+  },
+  {
+   "brett": "D09",
+   "position": 5,
+   "buchstabe": "X/Y/Z",
+   "hinweis": "Ein Holzblock für X, Y und Z (mit Katze)",
+   "bild": "trenner_XYZ.jpg"
+  }
+ ],
+ "buecher": [
+  {
+   "id": "D01-01",
+   "brett": "D01",
+   "position": 1,
+   "autor": "Kate Pepper",
+   "titel": "3 Wochen bis zur Wahrheit",
+   "status": "lesbar"
+  },
+  {
+   "id": "D01-02",
+   "brett": "D01",
+   "position": 2,
+   "autor": "Kate Pepper",
+   "titel": "Nur 15 Sekunden",
+   "status": "lesbar"
+  },
+  {
+   "id": "D01-03",
+   "brett": "D01",
+   "position": 3,
+   "autor": "Kate Pepper",
+   "titel": "48 Stunden",
+   "status": "lesbar"
+  },
+  {
+   "id": "D01-04",
+   "brett": "D01",
+   "position": 4,
+   "autor": "Kate Pepper",
+   "titel": "7 Minuten zu spät",
+   "status": "lesbar"
+  },
+  {
+   "id": "D01-05",
+   "brett": "D01",
+   "position": 5,
+   "autor": "Kate Pepper",
+   "titel": "5 Tage im Sommer",
+   "status": "lesbar"
+  },
+  {
+   "id": "D01-06",
+   "brett": "D01",
+   "position": 6,
+   "autor": "Julie Peters",
+   "titel": "Das Lied der Sonnenfänger",
+   "status": "lesbar"
+  },
+  {
+   "id": "D01-07",
+   "brett": "D01",
+   "position": 7,
+   "autor": "Julie Peters",
+   "titel": "Im Land des Feuerfalken",
+   "status": "lesbar"
+  },
+  {
+   "id": "D01-08",
+   "brett": "D01",
+   "position": 8,
+   "autor": "Terry Pratchett",
+   "titel": "Voll im Bilde",
+   "status": "lesbar",
+   "hinweis": "Goldmann 41543"
+  },
+  {
+   "id": "D01-09",
+   "brett": "D01",
+   "position": 9,
+   "autor": "Terry Pratchett",
+   "titel": "Rollende Steine",
+   "status": "lesbar"
+  },
+  {
+   "id": "D01-10",
+   "brett": "D01",
+   "position": 10,
+   "autor": "Terry Pratchett",
+   "titel": "Fliegende Fetzen",
+   "status": "lesbar"
+  },
+  {
+   "id": "D01-11",
+   "brett": "D01",
+   "position": 11,
+   "autor": "Lewis Perdue",
+   "titel": "Die Tochter Gottes",
+   "status": "lesbar"
+  },
+  {
+   "id": "D01-12",
+   "brett": "D01",
+   "position": 12,
+   "autor": "Oliver Pötzsch",
+   "titel": "Die Henkerstochter",
+   "status": "lesbar"
+  },
+  {
+   "id": "D01-13",
+   "brett": "D01",
+   "position": 13,
+   "autor": "Oliver Pötzsch",
+   "titel": "Die Henkerstochter und der schwarze Mönch",
+   "status": "lesbar"
+  },
+  {
+   "id": "D01-14",
+   "brett": "D01",
+   "position": 14,
+   "autor": "Oliver Pötzsch",
+   "titel": "Die Henkerstochter und der König der Bettler",
+   "status": "lesbar"
+  },
+  {
+   "id": "D01-15",
+   "brett": "D01",
+   "position": 15,
+   "autor": "Oliver Pötzsch",
+   "titel": "Die Henkerstochter und der Teufel von Bamberg",
+   "status": "lesbar"
+  },
+  {
+   "id": "D01-16",
+   "brett": "D01",
+   "position": 16,
+   "autor": "Oliver Pötzsch",
+   "titel": "Die Henkerstochter und der Fluch der Pest",
+   "status": "lesbar"
+  },
+  {
+   "id": "D01-17",
+   "brett": "D01",
+   "position": 17,
+   "autor": "Oliver Pötzsch",
+   "titel": "Der Hexer und die Henkerstochter",
+   "status": "lesbar"
+  },
+  {
+   "id": "D02-01",
+   "brett": "D02",
+   "position": 1,
+   "autor": "Oliver Pötzsch",
+   "titel": "Die Henkerstochter und der Rat der Zwölf",
+   "status": "lesbar"
+  },
+  {
+   "id": "D02-02",
+   "brett": "D02",
+   "position": 2,
+   "autor": "Oliver Pötzsch",
+   "titel": "Die Henkerstochter und das Spiel des Todes",
+   "status": "lesbar"
+  },
+  {
+   "id": "D02-03",
+   "brett": "D02",
+   "position": 3,
+   "autor": "Fernand Pouillon",
+   "titel": "Singende Steine",
+   "status": "lesbar"
+  },
+  {
+   "id": "D02-04",
+   "brett": "D02",
+   "position": 4,
+   "autor": "Douglas Preston; Lincoln Child",
+   "titel": "Formula",
+   "status": "lesbar"
+  },
+  {
+   "id": "D02-05",
+   "brett": "D02",
+   "position": 5,
+   "autor": "Douglas Preston; Lincoln Child",
+   "titel": "Attic",
+   "status": "lesbar"
+  },
+  {
+   "id": "D02-06",
+   "brett": "D02",
+   "position": 6,
+   "autor": "Lincoln Child",
+   "titel": "Wächter der Tiefe",
+   "status": "lesbar"
+  },
+  {
+   "id": "D02-07",
+   "brett": "D02",
+   "position": 7,
+   "autor": "Douglas Preston; Lincoln Child",
+   "titel": "Dark Secret",
+   "status": "lesbar"
+  },
+  {
+   "id": "D02-08",
+   "brett": "D02",
+   "position": 8,
+   "autor": "Douglas Preston; Lincoln Child",
+   "titel": "Thunderhead",
+   "status": "lesbar"
+  },
+  {
+   "id": "D02-09",
+   "brett": "D02",
+   "position": 9,
+   "autor": "Douglas Preston; Lincoln Child",
+   "titel": "Riptide",
+   "status": "lesbar"
+  },
+  {
+   "id": "D02-10",
+   "brett": "D02",
+   "position": 10,
+   "autor": "Douglas Preston; Lincoln Child",
+   "titel": "Ice Ship",
+   "status": "lesbar"
+  },
+  {
+   "id": "D02-11",
+   "brett": "D02",
+   "position": 11,
+   "autor": "Lincoln Child",
+   "titel": "Nullpunkt",
+   "status": "lesbar"
+  },
+  {
+   "id": "D02-12",
+   "brett": "D02",
+   "position": 12,
+   "autor": "Douglas Preston; Lincoln Child",
+   "titel": "Ritual",
+   "status": "lesbar"
+  },
+  {
+   "id": "D02-13",
+   "brett": "D02",
+   "position": 13,
+   "autor": "Douglas Preston; Lincoln Child",
+   "titel": "Burn Case",
+   "status": "lesbar"
+  },
+  {
+   "id": "D02-14",
+   "brett": "D02",
+   "position": 14,
+   "autor": "Douglas Preston; Lincoln Child",
+   "titel": "Mount Dragon",
+   "status": "lesbar"
+  },
+  {
+   "id": "D02-15",
+   "brett": "D02",
+   "position": 15,
+   "autor": "Douglas Preston",
+   "titel": "Credo",
+   "status": "lesbar"
+  },
+  {
+   "id": "D02-16",
+   "brett": "D02",
+   "position": 16,
+   "autor": "Douglas Preston",
+   "titel": "Canyon",
+   "status": "lesbar"
+  },
+  {
+   "id": "D03-01",
+   "brett": "D03",
+   "position": 1,
+   "autor": "Douglas Preston; Lincoln Child",
+   "titel": "Darkness",
+   "status": "lesbar"
+  },
+  {
+   "id": "D03-02",
+   "brett": "D03",
+   "position": 2,
+   "autor": "Douglas Preston",
+   "titel": "Der Krater",
+   "status": "lesbar"
+  },
+  {
+   "id": "D03-03",
+   "brett": "D03",
+   "position": 3,
+   "autor": "Douglas Preston",
+   "titel": "Der Codex",
+   "status": "lesbar"
+  },
+  {
+   "id": "D03-04",
+   "brett": "D03",
+   "position": 4,
+   "autor": "Claus Probst",
+   "titel": "Nummer Zwei",
+   "status": "lesbar"
+  },
+  {
+   "id": "D03-05",
+   "brett": "D03",
+   "position": 5,
+   "autor": "Cay Rademacher",
+   "titel": "Der Trümmermörder",
+   "status": "lesbar"
+  },
+  {
+   "id": "D03-06",
+   "brett": "D03",
+   "position": 6,
+   "autor": "Cay Rademacher",
+   "titel": "Der Schieber",
+   "status": "lesbar"
+  },
+  {
+   "id": "D03-07",
+   "brett": "D03",
+   "position": 7,
+   "autor": "Cay Rademacher",
+   "titel": "Der Fälscher",
+   "status": "lesbar"
+  },
+  {
+   "id": "D03-08",
+   "brett": "D03",
+   "position": 8,
+   "autor": "Matthew Reilly",
+   "titel": "Die Macht der sechs Steine",
+   "status": "lesbar"
+  },
+  {
+   "id": "D03-09",
+   "brett": "D03",
+   "position": 9,
+   "autor": "Matthew Reilly",
+   "titel": "Die Offensive",
+   "status": "lesbar",
+   "hinweis": "Exemplar 1 von 2 (beide 25881)"
+  },
+  {
+   "id": "D03-10",
+   "brett": "D03",
+   "position": 10,
+   "autor": "Matthew Reilly",
+   "titel": "Der fünfte Krieger",
+   "status": "lesbar"
+  },
+  {
+   "id": "D03-11",
+   "brett": "D03",
+   "position": 11,
+   "autor": "Matthew Reilly",
+   "titel": "Der Tempel",
+   "status": "lesbar"
+  },
+  {
+   "id": "D03-12",
+   "brett": "D03",
+   "position": 12,
+   "autor": "Matthew Reilly",
+   "titel": "Ice Station",
+   "status": "lesbar"
+  },
+  {
+   "id": "D03-13",
+   "brett": "D03",
+   "position": 13,
+   "autor": "Matthew Reilly",
+   "titel": "Operation Elite",
+   "status": "lesbar"
+  },
+  {
+   "id": "D03-14",
+   "brett": "D03",
+   "position": 14,
+   "autor": "Matthew Reilly",
+   "titel": "Die Offensive",
+   "status": "lesbar",
+   "hinweis": "Exemplar 2 von 2 (25881)"
+  },
+  {
+   "id": "D03-15",
+   "brett": "D03",
+   "position": 15,
+   "autor": "Matthew Reilly",
+   "titel": "Das Tartarus-Orakel",
+   "status": "lesbar"
+  },
+  {
+   "id": "D03-16",
+   "brett": "D03",
+   "position": 16,
+   "autor": "Matthew Reilly",
+   "titel": "Hell Island",
+   "status": "lesbar"
+  },
+  {
+   "id": "D03-17",
+   "brett": "D03",
+   "position": 17,
+   "autor": "Thomas Thiemeyer",
+   "titel": "Reptilia",
+   "status": "lesbar",
+   "hinweis": "Exemplar 1 von 2 (grüner Rücken)"
+  },
+  {
+   "id": "D03-18",
+   "brett": "D03",
+   "position": 18,
+   "autor": "Thomas Thiemeyer",
+   "titel": "Medusa",
+   "status": "lesbar"
+  },
+  {
+   "id": "D03-19",
+   "brett": "D03",
+   "position": 19,
+   "autor": "Thomas Thiemeyer",
+   "titel": "Magma",
+   "status": "lesbar"
+  },
+  {
+   "id": "D03-20",
+   "brett": "D03",
+   "position": 20,
+   "autor": "Thomas Thiemeyer",
+   "titel": "Nebra",
+   "status": "lesbar"
+  },
+  {
+   "id": "D03-21",
+   "brett": "D03",
+   "position": 21,
+   "autor": "Thomas Thiemeyer",
+   "titel": "Reptilia",
+   "status": "lesbar",
+   "hinweis": "Exemplar 2 von 2 (schwarz/gold)"
+  },
+  {
+   "id": "D04-01",
+   "brett": "D04",
+   "position": 1,
+   "autor": "Sven Regener",
+   "titel": "Herr Lehmann",
+   "status": "lesbar"
+  },
+  {
+   "id": "D04-02",
+   "brett": "D04",
+   "position": 2,
+   "autor": "Ilkka Remes",
+   "titel": "Tödlicher Sog",
+   "status": "lesbar"
+  },
+  {
+   "id": "D04-03",
+   "brett": "D04",
+   "position": 3,
+   "autor": "Emilie Richards",
+   "titel": "Sehnsucht nach Neuseeland",
+   "status": "lesbar"
+  },
+  {
+   "id": "D04-04",
+   "brett": "D04",
+   "position": 4,
+   "autor": "José Rodrigues dos Santos",
+   "titel": "Das Element",
+   "status": "lesbar"
+  },
+  {
+   "id": "D04-05",
+   "brett": "D04",
+   "position": 5,
+   "autor": "Joseph Rovan",
+   "titel": "Geschichten aus Dachau",
+   "status": "lesbar"
+  },
+  {
+   "id": "D04-06",
+   "brett": "D04",
+   "position": 6,
+   "autor": "Craig Robertson",
+   "titel": "Und Rache sollst du nehmen",
+   "status": "lesbar"
+  },
+  {
+   "id": "D04-07",
+   "brett": "D04",
+   "position": 7,
+   "autor": "Jeremy Robinson",
+   "titel": "Mission Hydra",
+   "status": "lesbar"
+  },
+  {
+   "id": "D04-08",
+   "brett": "D04",
+   "position": 8,
+   "autor": "Jeremy Robinson",
+   "titel": "Code Delta",
+   "status": "lesbar"
+  },
+  {
+   "id": "D04-09",
+   "brett": "D04",
+   "position": 9,
+   "autor": "James Rollins",
+   "titel": "Feuermönche",
+   "status": "lesbar"
+  },
+  {
+   "id": "D04-10",
+   "brett": "D04",
+   "position": 10,
+   "autor": "James Rollins",
+   "titel": "Der Genesis-Plan",
+   "status": "lesbar"
+  },
+  {
+   "id": "D04-11",
+   "brett": "D04",
+   "position": 11,
+   "autor": "James Rollins",
+   "titel": "Das Messias-Gen",
+   "status": "lesbar"
+  },
+  {
+   "id": "D04-12",
+   "brett": "D04",
+   "position": 12,
+   "autor": "James Rollins",
+   "titel": "Operation Amazonas",
+   "status": "lesbar"
+  },
+  {
+   "id": "D04-13",
+   "brett": "D04",
+   "position": 13,
+   "autor": "James Rollins",
+   "titel": "Sandsturm",
+   "status": "lesbar"
+  },
+  {
+   "id": "D04-14",
+   "brett": "D04",
+   "position": 14,
+   "autor": "James Rollins",
+   "titel": "Mission Arktis",
+   "status": "lesbar"
+  },
+  {
+   "id": "D04-15",
+   "brett": "D04",
+   "position": 15,
+   "autor": "James Rollins",
+   "titel": "Der Judas-Code",
+   "status": "lesbar"
+  },
+  {
+   "id": "D04-16",
+   "brett": "D04",
+   "position": 16,
+   "autor": "James Rollins",
+   "titel": "Im Dreieck des Drachen",
+   "status": "lesbar"
+  },
+  {
+   "id": "D04-17",
+   "brett": "D04",
+   "position": 17,
+   "autor": null,
+   "titel": null,
+   "status": "nicht lesbar",
+   "hinweis": "schwarzes Buch mit nach innen gedrehtem Rücken"
+  },
+  {
+   "id": "D04-18",
+   "brett": "D04",
+   "position": 18,
+   "autor": "Karen Rose",
+   "titel": "Todesstoss",
+   "status": "lesbar"
+  },
+  {
+   "id": "D04-19",
+   "brett": "D04",
+   "position": 19,
+   "autor": "Karen Rose",
+   "titel": "Todesspiele",
+   "status": "lesbar"
+  },
+  {
+   "id": "D05-01",
+   "brett": "D05",
+   "position": 1,
+   "autor": "Karen Rose",
+   "titel": "Todesschrei",
+   "status": "lesbar"
+  },
+  {
+   "id": "D05-02",
+   "brett": "D05",
+   "position": 2,
+   "autor": "Karen Rose",
+   "titel": "Todeskleid",
+   "status": "lesbar"
+  },
+  {
+   "id": "D05-03",
+   "brett": "D05",
+   "position": 3,
+   "autor": "Karen Rose",
+   "titel": "Todesherz",
+   "status": "lesbar"
+  },
+  {
+   "id": "D05-04",
+   "brett": "D05",
+   "position": 4,
+   "autor": "Karen Rose",
+   "titel": "Todesbräute",
+   "status": "lesbar"
+  },
+  {
+   "id": "D06-01",
+   "brett": "D06",
+   "position": 1,
+   "autor": "Ellen Sandberg",
+   "titel": "Die Vergessenen",
+   "status": "lesbar"
+  },
+  {
+   "id": "D06-02",
+   "brett": "D06",
+   "position": 2,
+   "autor": "John Saul",
+   "titel": "Am Strand des Todes",
+   "status": "lesbar"
+  },
+  {
+   "id": "D06-03",
+   "brett": "D06",
+   "position": 3,
+   "autor": "Frank Schätzing",
+   "titel": "Nachrichten aus einem unbekannten Universum",
+   "status": "lesbar"
+  },
+  {
+   "id": "D06-04",
+   "brett": "D06",
+   "position": 4,
+   "autor": "Frank Schätzing",
+   "titel": "Limit",
+   "status": "lesbar"
+  },
+  {
+   "id": "D06-05",
+   "brett": "D06",
+   "position": 5,
+   "autor": "Lia Scott",
+   "titel": "Sturmjahre 1: Ein Gefühl von Unendlichkeit",
+   "status": "lesbar"
+  },
+  {
+   "id": "D06-06",
+   "brett": "D06",
+   "position": 6,
+   "autor": "Lia Scott",
+   "titel": "Sturmjahre 2: Das Versprechen einer neuen Zeit",
+   "status": "lesbar"
+  },
+  {
+   "id": "D06-07",
+   "brett": "D06",
+   "position": 7,
+   "autor": "Lia Scott",
+   "titel": "Sturmjahre 3: Die Melodie der Freiheit",
+   "status": "lesbar"
+  },
+  {
+   "id": "D06-08",
+   "brett": "D06",
+   "position": 8,
+   "autor": "Lia Scott",
+   "titel": "Sturmjahre 4: Der Ruf des Glücks",
+   "status": "lesbar"
+  },
+  {
+   "id": "D06-09",
+   "brett": "D06",
+   "position": 9,
+   "autor": "Lia Scott",
+   "titel": "Sturmjahre 5: Ein Traum von morgen",
+   "status": "lesbar"
+  },
+  {
+   "id": "D06-10",
+   "brett": "D06",
+   "position": 10,
+   "autor": "Harald Schmidt",
+   "titel": "Sex ist dem Jakobsweg sein Genitiv",
+   "status": "lesbar"
+  },
+  {
+   "id": "D06-11",
+   "brett": "D06",
+   "position": 11,
+   "autor": "Schofield",
+   "titel": "Das sexuelle Verhalten junger Leute",
+   "status": "lesbar"
+  },
+  {
+   "id": "D06-12",
+   "brett": "D06",
+   "position": 12,
+   "autor": "Eric-Emmanuel Schmitt",
+   "titel": "Das Kind von Noah",
+   "status": "lesbar"
+  },
+  {
+   "id": "D06-13",
+   "brett": "D06",
+   "position": 13,
+   "autor": "Jörg Schmitt-Kilian",
+   "titel": "Leichenspuren",
+   "status": "lesbar"
+  },
+  {
+   "id": "D07-01",
+   "brett": "D07",
+   "position": 1,
+   "autor": "Patricia Shaw",
+   "titel": "Wind des Südens",
+   "status": "lesbar"
+  },
+  {
+   "id": "D07-02",
+   "brett": "D07",
+   "position": 2,
+   "autor": "Patricia Shaw",
+   "titel": "Weites wildes Land",
+   "status": "lesbar"
+  },
+  {
+   "id": "D07-03",
+   "brett": "D07",
+   "position": 3,
+   "autor": "Patricia Shaw",
+   "titel": "Feuerbucht",
+   "status": "lesbar"
+  },
+  {
+   "id": "D07-04",
+   "brett": "D07",
+   "position": 4,
+   "autor": "Samuel Shem",
+   "titel": "Doctor Fine",
+   "status": "lesbar"
+  },
+  {
+   "id": "D07-05",
+   "brett": "D07",
+   "position": 5,
+   "autor": "Samuel Shem",
+   "titel": "Mount Misery",
+   "status": "lesbar"
+  },
+  {
+   "id": "D07-06",
+   "brett": "D07",
+   "position": 6,
+   "autor": "Scott Sigler",
+   "titel": "Implantiert",
+   "status": "lesbar"
+  },
+  {
+   "id": "D07-07",
+   "brett": "D07",
+   "position": 7,
+   "autor": "Scott Sigler",
+   "titel": "EarthCore",
+   "status": "lesbar"
+  },
+  {
+   "id": "D07-08",
+   "brett": "D07",
+   "position": 8,
+   "autor": "Scott Sigler",
+   "titel": "Infiziert",
+   "status": "lesbar"
+  },
+  {
+   "id": "D07-09",
+   "brett": "D07",
+   "position": 9,
+   "autor": "Scott Sigler",
+   "titel": "Virulent",
+   "status": "lesbar"
+  },
+  {
+   "id": "D07-10",
+   "brett": "D07",
+   "position": 10,
+   "autor": "Heinz Straub",
+   "titel": "Mord am Grötzinger Baggersee",
+   "status": "lesbar"
+  },
+  {
+   "id": "D07-11",
+   "brett": "D07",
+   "position": 11,
+   "autor": "Giles Smith",
+   "titel": "Lost in Music",
+   "status": "lesbar"
+  },
+  {
+   "id": "D07-12",
+   "brett": "D07",
+   "position": 12,
+   "autor": "Nicholas Sparks",
+   "titel": "Das Wunder eines Augenblicks",
+   "status": "lesbar"
+  },
+  {
+   "id": "D07-13",
+   "brett": "D07",
+   "position": 13,
+   "autor": "Karin Slaughter",
+   "titel": "Dreh dich nicht um",
+   "status": "lesbar"
+  },
+  {
+   "id": "D07-14",
+   "brett": "D07",
+   "position": 14,
+   "autor": "Karin Slaughter",
+   "titel": "Entsetzen",
+   "status": "lesbar"
+  },
+  {
+   "id": "D07-15",
+   "brett": "D07",
+   "position": 15,
+   "autor": "Karin Slaughter",
+   "titel": "Belladonna",
+   "status": "lesbar"
+  },
+  {
+   "id": "D07-16",
+   "brett": "D07",
+   "position": 16,
+   "autor": "Karin Slaughter",
+   "titel": "Unverstanden",
+   "status": "lesbar"
+  },
+  {
+   "id": "D07-17",
+   "brett": "D07",
+   "position": 17,
+   "autor": "Karin Slaughter",
+   "titel": "Verstummt",
+   "status": "lesbar"
+  },
+  {
+   "id": "D07-18",
+   "brett": "D07",
+   "position": 18,
+   "autor": "Karin Slaughter",
+   "titel": "Gottlos",
+   "status": "lesbar"
+  },
+  {
+   "id": "D07-19",
+   "brett": "D07",
+   "position": 19,
+   "autor": "Karin Slaughter",
+   "titel": "Schattenblume",
+   "status": "lesbar"
+  },
+  {
+   "id": "D08-01",
+   "brett": "D08",
+   "position": 1,
+   "autor": "Karin Slaughter",
+   "titel": "Vergiss mein nicht",
+   "status": "lesbar"
+  },
+  {
+   "id": "D08-02",
+   "brett": "D08",
+   "position": 2,
+   "autor": "Karin Slaughter",
+   "titel": "Zerstört",
+   "status": "lesbar"
+  },
+  {
+   "id": "D08-03",
+   "brett": "D08",
+   "position": 3,
+   "autor": "Karin Slaughter",
+   "titel": "Tote Augen",
+   "status": "lesbar"
+  },
+  {
+   "id": "D08-04",
+   "brett": "D08",
+   "position": 4,
+   "autor": "Karin Slaughter",
+   "titel": "Cop Town",
+   "status": "lesbar"
+  },
+  {
+   "id": "D08-05",
+   "brett": "D08",
+   "position": 5,
+   "autor": "Karin Slaughter",
+   "titel": "Die gute Tochter",
+   "status": "lesbar"
+  },
+  {
+   "id": "D08-06",
+   "brett": "D08",
+   "position": 6,
+   "autor": "Anne Stern",
+   "titel": "Fräulein Gold: Schatten und Licht",
+   "status": "lesbar"
+  },
+  {
+   "id": "D08-07",
+   "brett": "D08",
+   "position": 7,
+   "autor": "Anne Stern",
+   "titel": "Fräulein Gold: Scheunenkinder",
+   "status": "lesbar"
+  },
+  {
+   "id": "D08-08",
+   "brett": "D08",
+   "position": 8,
+   "autor": "Anne Stern",
+   "titel": "Fräulein Gold: Der Himmel über der Stadt",
+   "status": "lesbar"
+  },
+  {
+   "id": "D08-09",
+   "brett": "D08",
+   "position": 9,
+   "autor": "Anne Stern",
+   "titel": "Fräulein Gold: Die Stunde der Frauen",
+   "status": "lesbar"
+  },
+  {
+   "id": "D08-10",
+   "brett": "D08",
+   "position": 10,
+   "autor": "Anne Stern",
+   "titel": "Fräulein Gold: Die Rote Insel",
+   "status": "lesbar"
+  },
+  {
+   "id": "D08-11",
+   "brett": "D08",
+   "position": 11,
+   "autor": "Anne Stern",
+   "titel": "Fräulein Gold: Die Lichter der Stadt",
+   "status": "lesbar"
+  },
+  {
+   "id": "D08-12",
+   "brett": "D08",
+   "position": 12,
+   "autor": "Anne Stern",
+   "titel": "Fräulein Gold: Nacht über der Havel",
+   "status": "lesbar"
+  },
+  {
+   "id": "D08-13",
+   "brett": "D08",
+   "position": 13,
+   "autor": "Anne Stern",
+   "titel": "Fräulein Gold: Der Preis der Freiheit",
+   "status": "lesbar"
+  },
+  {
+   "id": "D09-01",
+   "brett": "D09",
+   "position": 1,
+   "autor": "Linda Winterberg",
+   "titel": "Das Haus der verlorenen Kinder",
+   "status": "lesbar"
+  },
+  {
+   "id": "D09-02",
+   "brett": "D09",
+   "position": 2,
+   "autor": "Linda Winterberg",
+   "titel": "Aufbruch in ein neues Leben",
+   "status": "lesbar"
+  },
+  {
+   "id": "D09-03",
+   "brett": "D09",
+   "position": 3,
+   "autor": "Linda Winterberg",
+   "titel": "Jahre der Veränderung",
+   "status": "lesbar"
+  },
+  {
+   "id": "D09-04",
+   "brett": "D09",
+   "position": 4,
+   "autor": "Linda Winterberg",
+   "titel": "Schicksalhafte Zeiten",
+   "status": "lesbar"
+  },
+  {
+   "id": "D09-05",
+   "brett": "D09",
+   "position": 5,
+   "autor": "Joachim Zander",
+   "titel": "Der Schwimmer",
+   "status": "lesbar"
+  },
+  {
+   "id": "D09-06",
+   "brett": "D09",
+   "position": 6,
+   "autor": "Juli Zeh",
+   "titel": "Corpus Delicti",
+   "status": "lesbar"
+  },
+  {
+   "id": "D09-07",
+   "brett": "D09",
+   "position": 7,
+   "autor": "Gruberová; Zeller",
+   "titel": "Geboren im KZ",
+   "status": "lesbar"
+  },
+  {
+   "id": "D09-08",
+   "brett": "D09",
+   "position": 8,
+   "autor": "Stefan Zweig",
+   "titel": "Schachnovelle",
+   "status": "lesbar"
+  },
+  {
+   "id": "E01-01",
+   "brett": "E01",
+   "position": 1,
+   "autor": "Andreas Schlüter",
+   "titel": "Level 4.2: Zurück in der Stadt der Kinder",
+   "status": "lesbar"
+  },
+  {
+   "id": "E01-02",
+   "brett": "E01",
+   "position": 2,
+   "autor": "Manfred Masannek",
+   "titel": "Die Wilden Fußballkerle 6",
+   "status": "teilweise",
+   "hinweis": "Autor nur als „Masannek“ lesbar"
+  },
+  {
+   "id": "E01-03",
+   "brett": "E01",
+   "position": 3,
+   "autor": "Die drei ??? Kids",
+   "titel": "Panik im Paradies",
+   "status": "lesbar",
+   "hinweis": "dtv junior 70809"
+  },
+  {
+   "id": "E01-04",
+   "brett": "E01",
+   "position": 4,
+   "autor": "Oliver Polak",
+   "titel": "Ich darf das, ich bin Jude",
+   "status": "lesbar"
+  },
+  {
+   "id": "E01-05",
+   "brett": "E01",
+   "position": 5,
+   "autor": "Oliver Ratajczak",
+   "titel": "Flurfunk 3.0",
+   "status": "lesbar"
+  },
+  {
+   "id": "E01-06",
+   "brett": "E01",
+   "position": 6,
+   "autor": "Kirsten Boie",
+   "titel": "Dunkelnacht",
+   "status": "lesbar"
+  },
+  {
+   "id": "E01-07",
+   "brett": "E01",
+   "position": 7,
+   "autor": "Judith Kerr",
+   "titel": "Als Hitler das rosa Kaninchen stahl",
+   "status": "lesbar"
+  },
+  {
+   "id": "E01-08",
+   "brett": "E01",
+   "position": 8,
+   "autor": "Noack",
+   "titel": "Die Webers, eine deutsche Familie",
+   "status": "teilweise",
+   "hinweis": "Vorname nicht lesbar"
+  },
+  {
+   "id": "E01-09",
+   "brett": "E01",
+   "position": 9,
+   "autor": "Glade-Hassenmüller",
+   "titel": "Gute Nacht Zuckerpüppchen",
+   "status": "teilweise",
+   "hinweis": "Vorname nicht lesbar"
+  },
+  {
+   "id": "E01-10",
+   "brett": "E01",
+   "position": 10,
+   "autor": null,
+   "titel": "Gebt uns Bücher – gebt uns Flügel",
+   "status": "teilweise",
+   "hinweis": "Autor nicht lesbar"
+  },
+  {
+   "id": "E01-11",
+   "brett": "E01",
+   "position": 11,
+   "autor": "Hans Manz; Werner Hofmann",
+   "titel": "Konrad",
+   "status": "lesbar"
+  },
+  {
+   "id": "E01-12",
+   "brett": "E01",
+   "position": 12,
+   "autor": "Tomi Ungerer",
+   "titel": "Der Mondmann",
+   "status": "lesbar"
+  },
+  {
+   "id": "E01-13",
+   "brett": "E01",
+   "position": 13,
+   "autor": "Jean de Brunhoff",
+   "titel": "Zephir macht Ferien",
+   "status": "lesbar"
+  },
+  {
+   "id": "E01-14",
+   "brett": "E01",
+   "position": 14,
+   "autor": "Jean de Brunhoff",
+   "titel": "Babar und der Weihnachtsmann",
+   "status": "lesbar"
+  },
+  {
+   "id": "E01-15",
+   "brett": "E01",
+   "position": 15,
+   "autor": "Jean de Brunhoff",
+   "titel": "Babar auf Reisen",
+   "status": "lesbar"
+  },
+  {
+   "id": "E01-16",
+   "brett": "E01",
+   "position": 16,
+   "autor": "Jean de Brunhoff",
+   "titel": null,
+   "status": "nicht lesbar",
+   "hinweis": "kinder-detebe 38, Titel nicht lesbar"
+  },
+  {
+   "id": "E01-17",
+   "brett": "E01",
+   "position": 17,
+   "autor": "Laurent de Brunhoff",
+   "titel": "Babars Geburtstag",
+   "status": "lesbar"
+  },
+  {
+   "id": "E01-18",
+   "brett": "E01",
+   "position": 18,
+   "autor": "Laurent de Brunhoff",
+   "titel": "Babar und die vier Diebe",
+   "status": "lesbar"
+  },
+  {
+   "id": "E01-19",
+   "brett": "E01",
+   "position": 19,
+   "autor": "Laurent de Brunhoff",
+   "titel": "Babar … Amerika (Titel unsicher)",
+   "status": "teilweise"
+  },
+  {
+   "id": "E01-20",
+   "brett": "E01",
+   "position": 20,
+   "autor": "de Brunhoff",
+   "titel": null,
+   "status": "nicht lesbar",
+   "hinweis": "Babar-Band, Titel nicht lesbar"
+  },
+  {
+   "id": "E01-21",
+   "brett": "E01",
+   "position": 21,
+   "autor": "Jean de Brunhoff",
+   "titel": "Die Geschichte von Babar",
+   "status": "teilweise",
+   "hinweis": "kinder-detebe 25005 (unsicher)"
+  },
+  {
+   "id": "E01-22",
+   "brett": "E01",
+   "position": 22,
+   "autor": "Michael Ende",
+   "titel": "Der satanarchäolügenialkohöllische Wunschpunsch",
+   "status": "lesbar"
+  },
+  {
+   "id": "E01-23",
+   "brett": "E01",
+   "position": 23,
+   "autor": "Erich Kästner",
+   "titel": "Pünktchen und Anton",
+   "status": "lesbar"
+  },
+  {
+   "id": "E01-24",
+   "brett": "E01",
+   "position": 24,
+   "autor": "Andreas Schlüter",
+   "titel": "Kid City Level 4: Achtung, Zeitfalle!",
+   "status": "lesbar"
+  },
+  {
+   "id": "E01-25",
+   "brett": "E01",
+   "position": 25,
+   "autor": "Andreas Schlüter",
+   "titel": "Kid City Level 4: Chaos im Netzwerk-Clan",
+   "status": "lesbar"
+  },
+  {
+   "id": "E01-26",
+   "brett": "E01",
+   "position": 26,
+   "autor": "Andreas Schlüter",
+   "titel": "Kid City Level 4: 2049",
+   "status": "lesbar"
+  },
+  {
+   "id": "E01-27",
+   "brett": "E01",
+   "position": 27,
+   "autor": "Michael Bond",
+   "titel": "Das Brönner Bilderbuch mit dem lustigen kleinen Bär Paddington",
+   "status": "lesbar"
+  },
+  {
+   "id": "E01-28",
+   "brett": "E01",
+   "position": 28,
+   "autor": "Janosch",
+   "titel": "Schnuddelbuddel sagt Gutnacht",
+   "status": "lesbar"
+  },
+  {
+   "id": "E01-29",
+   "brett": "E01",
+   "position": 29,
+   "autor": "Korschunow",
+   "titel": "Der Findefuchs",
+   "status": "lesbar"
+  },
+  {
+   "id": "E01-30",
+   "brett": "E01",
+   "position": 30,
+   "autor": "Jean Van Leeuwen",
+   "titel": "Oliver und Amanda bekommen Besuch",
+   "status": "lesbar"
+  },
+  {
+   "id": "E01-31",
+   "brett": "E01",
+   "position": 31,
+   "autor": "Anatoli Pristawkin",
+   "titel": "Wir Kuckuckskinder",
+   "status": "lesbar"
+  },
+  {
+   "id": "E01-32",
+   "brett": "E01",
+   "position": 32,
+   "autor": "Julia Donaldson; Axel Scheffler",
+   "titel": "Das Grüffelokind",
+   "status": "lesbar"
+  },
+  {
+   "id": "E01-33",
+   "brett": "E01",
+   "position": 33,
+   "autor": "Paul Maar",
+   "titel": "Dann wird es wohl das Nashorn sein",
+   "status": "lesbar"
+  },
+  {
+   "id": "E01-34",
+   "brett": "E01",
+   "position": 34,
+   "autor": "Korschunow",
+   "titel": "Steffi und Muckel Schlappohr",
+   "status": "lesbar"
+  },
+  {
+   "id": "E01-35",
+   "brett": "E01",
+   "position": 35,
+   "autor": "Korschunow",
+   "titel": "Steffis roter Luftballon",
+   "status": "lesbar"
+  },
+  {
+   "id": "E01-36",
+   "brett": "E01",
+   "position": 36,
+   "autor": "Korschunow",
+   "titel": "Für Steffi fängt die Schule an",
+   "status": "lesbar"
+  },
+  {
+   "id": "E01-37",
+   "brett": "E01",
+   "position": 37,
+   "autor": "Viorst",
+   "titel": "Krach",
+   "status": "lesbar"
+  },
+  {
+   "id": "E01-38",
+   "brett": "E01",
+   "position": 38,
+   "autor": "Die drei ??? Kids",
+   "titel": "Die drei ??? Kids 31: Rückkehr der Saurier",
+   "status": "lesbar",
+   "hinweis": "Titel aus der Bandnummer auf dem Rücken ergänzt (Kosmos, Hardcover)"
+  },
+  {
+   "id": "E01-39",
+   "brett": "E01",
+   "position": 39,
+   "autor": "Die drei ??? Kids",
+   "titel": "Die drei ??? Kids 47: Falsche Fußballfreunde",
+   "status": "lesbar",
+   "hinweis": "Titel aus der Bandnummer auf dem Rücken ergänzt (Kosmos, Hardcover)"
+  },
+  {
+   "id": "E01-40",
+   "brett": "E01",
+   "position": 40,
+   "autor": "Die drei ??? Kids",
+   "titel": "Die drei ??? Kids 25: In letzter Sekunde",
+   "status": "lesbar",
+   "hinweis": "Titel aus der Bandnummer auf dem Rücken ergänzt (Kosmos, Hardcover)"
+  },
+  {
+   "id": "E01-41",
+   "brett": "E01",
+   "position": 41,
+   "autor": "Die drei ??? Kids",
+   "titel": "Die drei ??? Kids 1: Panik im Paradies",
+   "status": "lesbar",
+   "hinweis": "Zweites Exemplar von Band 1 (Hardcover); Titel aus der Bandnummer ergänzt"
+  },
+  {
+   "id": "E01-42",
+   "brett": "E01",
+   "position": 42,
+   "autor": "Die drei ??? Kids",
+   "titel": "Die drei ??? Kids 2: Radio Rocky Beach",
+   "status": "lesbar",
+   "hinweis": "Titel aus der Bandnummer auf dem Rücken ergänzt (Kosmos, Hardcover)"
+  },
+  {
+   "id": "E01-43",
+   "brett": "E01",
+   "position": 43,
+   "autor": "Die drei ??? Kids",
+   "titel": "Die drei ??? Kids 5: Flucht in die Zukunft",
+   "status": "lesbar",
+   "hinweis": "Titel aus der Bandnummer auf dem Rücken ergänzt (Kosmos, Hardcover)"
+  },
+  {
+   "id": "E01-44",
+   "brett": "E01",
+   "position": 44,
+   "autor": "Die drei ??? Kids",
+   "titel": "Die drei ??? Kids 61: Alarm im Dino-Park",
+   "status": "lesbar",
+   "hinweis": "Titel aus der Bandnummer auf dem Rücken ergänzt (Kosmos, Hardcover)"
+  },
+  {
+   "id": "E01-45",
+   "brett": "E01",
+   "position": 45,
+   "autor": "Die drei ??? Kids",
+   "titel": "Die drei ??? Kids 74: Das Schienen-Monster",
+   "status": "lesbar",
+   "hinweis": "Titel aus der Bandnummer auf dem Rücken ergänzt (Kosmos, Hardcover)"
+  },
+  {
+   "id": "E01-46",
+   "brett": "E01",
+   "position": 46,
+   "autor": "Die drei ??? Kids",
+   "titel": "Mission Pinguin",
+   "status": "lesbar"
+  },
+  {
+   "id": "E01-47",
+   "brett": "E01",
+   "position": 47,
+   "autor": "Die drei ???",
+   "titel": "Reise ins Grauen (Dreifachband)",
+   "status": "lesbar"
+  },
+  {
+   "id": "E01-48",
+   "brett": "E01",
+   "position": 48,
+   "autor": "Die drei ??? Kids",
+   "titel": "Fußballwunder (Dreifachband)",
+   "status": "lesbar"
+  },
+  {
+   "id": "E01-49",
+   "brett": "E01",
+   "position": 49,
+   "autor": "Die drei ???",
+   "titel": "Eine schreckliche Bescherung",
+   "status": "lesbar"
+  },
+  {
+   "id": "E01-50",
+   "brett": "E01",
+   "position": 50,
+   "autor": "Die drei ??? Kids",
+   "titel": "Das Gruselabyrinth: Mit 30 spannenden Rätseln",
+   "status": "lesbar"
+  },
+  {
+   "id": "E02-01",
+   "brett": "E02",
+   "position": 1,
+   "autor": "Milne",
+   "titel": "Pu der Bär",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 1 (Nummer vermutet, Bandzahl verdeckt)"
+  },
+  {
+   "id": "E02-02",
+   "brett": "E02",
+   "position": 2,
+   "autor": "Lindgren",
+   "titel": "Kalle Blomquist – Meisterdetektiv",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 2 (Nummer vermutet, Bandzahl verdeckt)"
+  },
+  {
+   "id": "E02-03",
+   "brett": "E02",
+   "position": 3,
+   "autor": "Fährmann",
+   "titel": "Der lange Weg des Lukas B.",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 3 (Nummer vermutet, Bandzahl verdeckt)"
+  },
+  {
+   "id": "E02-04",
+   "brett": "E02",
+   "position": 4,
+   "autor": "Nöstlinger",
+   "titel": "Konrad oder Das Kind aus der Konservenbüchse",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 4 (Nummer vermutet, Bandzahl verdeckt)"
+  },
+  {
+   "id": "E02-05",
+   "brett": "E02",
+   "position": 5,
+   "autor": "Janosch",
+   "titel": "Lari Fari Mogelzahn",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 5"
+  },
+  {
+   "id": "E02-06",
+   "brett": "E02",
+   "position": 6,
+   "autor": "MacLachlan",
+   "titel": "Schere, Stein, Papier",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 6"
+  },
+  {
+   "id": "E02-07",
+   "brett": "E02",
+   "position": 7,
+   "autor": "Kordon",
+   "titel": "Die roten Matrosen",
+   "status": "teilweise",
+   "hinweis": "SZ Junge Bibliothek Nr. 9 (Nummer vermutet: Lücke zwischen 6 und 7)"
+  },
+  {
+   "id": "E02-08",
+   "brett": "E02",
+   "position": 8,
+   "autor": "Krüss",
+   "titel": "Mein Urgroßvater und ich",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 7"
+  },
+  {
+   "id": "E02-09",
+   "brett": "E02",
+   "position": 9,
+   "autor": "Funke",
+   "titel": "Potilla",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 8"
+  },
+  {
+   "id": "E02-10",
+   "brett": "E02",
+   "position": 10,
+   "autor": "Bolt",
+   "titel": "Der kleine dicke Ritter",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 10"
+  },
+  {
+   "id": "E02-11",
+   "brett": "E02",
+   "position": 11,
+   "autor": "Pausewang",
+   "titel": "Die Wolke",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 11"
+  },
+  {
+   "id": "E02-12",
+   "brett": "E02",
+   "position": 12,
+   "autor": "Travers",
+   "titel": "Mary Poppins",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 12"
+  },
+  {
+   "id": "E02-13",
+   "brett": "E02",
+   "position": 13,
+   "autor": "Richter",
+   "titel": "Der Hund mit dem gelben Herzen oder die Geschichte vom Gegenteil",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 13"
+  },
+  {
+   "id": "E02-14",
+   "brett": "E02",
+   "position": 14,
+   "autor": "Lofting",
+   "titel": "Dr. Dolittle und seine Tiere",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 14"
+  },
+  {
+   "id": "E02-15",
+   "brett": "E02",
+   "position": 15,
+   "autor": "Schami",
+   "titel": "Eine Hand voller Sterne",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 15"
+  },
+  {
+   "id": "E02-16",
+   "brett": "E02",
+   "position": 16,
+   "autor": "Procházka",
+   "titel": "David und der Weihnachtskarpfen",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 16"
+  },
+  {
+   "id": "E02-17",
+   "brett": "E02",
+   "position": 17,
+   "autor": "Ende",
+   "titel": "Der satanarchäolügenialkohöllische Wunschpunsch",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 17"
+  },
+  {
+   "id": "E02-18",
+   "brett": "E02",
+   "position": 18,
+   "autor": "Hohlbein",
+   "titel": "Drachenfeuer",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 18"
+  },
+  {
+   "id": "E02-19",
+   "brett": "E02",
+   "position": 19,
+   "autor": "Gardiner",
+   "titel": "Steinadler",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 19"
+  },
+  {
+   "id": "E02-20",
+   "brett": "E02",
+   "position": 20,
+   "autor": "Maar",
+   "titel": "Der tätowierte Hund",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 20"
+  },
+  {
+   "id": "E02-21",
+   "brett": "E02",
+   "position": 21,
+   "autor": "Andersen",
+   "titel": "Petruschkas Lackschuhe",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 21"
+  },
+  {
+   "id": "E02-22",
+   "brett": "E02",
+   "position": 22,
+   "autor": "Jansson",
+   "titel": "Die Mumins: Eine drollige Gesellschaft",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 22"
+  },
+  {
+   "id": "E02-23",
+   "brett": "E02",
+   "position": 23,
+   "autor": "Reuter",
+   "titel": "So einen wie mich kann man nicht von den Bäumen pflücken, sagt Buster",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 23"
+  },
+  {
+   "id": "E02-24",
+   "brett": "E02",
+   "position": 24,
+   "autor": "Andreas Steinhöfel",
+   "titel": "Die Mitte der Welt",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 24"
+  },
+  {
+   "id": "E02-25",
+   "brett": "E02",
+   "position": 25,
+   "autor": "Kästner",
+   "titel": "Pünktchen und Anton",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 25"
+  },
+  {
+   "id": "E02-26",
+   "brett": "E02",
+   "position": 26,
+   "autor": "Guggenmos",
+   "titel": "Was denkt die Maus am Donnerstag",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 26"
+  },
+  {
+   "id": "E02-27",
+   "brett": "E02",
+   "position": 27,
+   "autor": "Härtling",
+   "titel": "Das war der Hirbel",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 27"
+  },
+  {
+   "id": "E02-28",
+   "brett": "E02",
+   "position": 28,
+   "autor": "Lembcke",
+   "titel": "Als die Steine noch Vögel waren",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 28"
+  },
+  {
+   "id": "E02-29",
+   "brett": "E02",
+   "position": 29,
+   "autor": "Wynne Jones",
+   "titel": "Zauberstreit in Caprona",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 29"
+  },
+  {
+   "id": "E02-30",
+   "brett": "E02",
+   "position": 30,
+   "autor": "Boie",
+   "titel": "Mit Jakob wurde alles anders",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 30"
+  },
+  {
+   "id": "E02-31",
+   "brett": "E02",
+   "position": 31,
+   "autor": "Thor",
+   "titel": "Eine Insel im Meer",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 31"
+  },
+  {
+   "id": "E02-32",
+   "brett": "E02",
+   "position": 32,
+   "autor": "Korschunow",
+   "titel": "Die Wawuschels mit den grünen Haaren",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 32"
+  },
+  {
+   "id": "E02-33",
+   "brett": "E02",
+   "position": 33,
+   "autor": "Grossman",
+   "titel": "Zickzackkind",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 33"
+  },
+  {
+   "id": "E02-34",
+   "brett": "E02",
+   "position": 34,
+   "autor": "Michels",
+   "titel": "Kleiner König Kalle Wirsch",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 34"
+  },
+  {
+   "id": "E02-35",
+   "brett": "E02",
+   "position": 35,
+   "autor": "Schulz",
+   "titel": "Auf dem Strom",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 35"
+  },
+  {
+   "id": "E02-36",
+   "brett": "E02",
+   "position": 36,
+   "autor": null,
+   "titel": null,
+   "status": "nicht lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 36, folienverpackt, Rücken nicht lesbar"
+  },
+  {
+   "id": "E02-37",
+   "brett": "E02",
+   "position": 37,
+   "autor": "Hacks",
+   "titel": "Liebkind im Vogelnest",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 37"
+  },
+  {
+   "id": "E02-38",
+   "brett": "E02",
+   "position": 38,
+   "autor": "Heuck",
+   "titel": "Saids Geschichte",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 38"
+  },
+  {
+   "id": "E02-39",
+   "brett": "E02",
+   "position": 39,
+   "autor": "Pludra",
+   "titel": "Das Herz des Piraten",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 39"
+  },
+  {
+   "id": "E02-40",
+   "brett": "E02",
+   "position": 40,
+   "autor": "Linde",
+   "titel": "Wie eine Hecke voll Himbeeren",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 40"
+  },
+  {
+   "id": "E02-41",
+   "brett": "E02",
+   "position": 41,
+   "autor": "Spinelli",
+   "titel": "Taubenjagd",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 41"
+  },
+  {
+   "id": "E02-42",
+   "brett": "E02",
+   "position": 42,
+   "autor": "Krüger",
+   "titel": "Wir alle für immer zusammen",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 42"
+  },
+  {
+   "id": "E02-43",
+   "brett": "E02",
+   "position": 43,
+   "autor": "Och",
+   "titel": "Das Salz der Erde und das dumme Schaf",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 43"
+  },
+  {
+   "id": "E02-44",
+   "brett": "E02",
+   "position": 44,
+   "autor": "Stoffels",
+   "titel": "Moische und Rejsele",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 44"
+  },
+  {
+   "id": "E03-01",
+   "brett": "E03",
+   "position": 1,
+   "autor": "Almond",
+   "titel": "Zeit des Mondes",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 45"
+  },
+  {
+   "id": "E03-02",
+   "brett": "E03",
+   "position": 2,
+   "autor": "Hein",
+   "titel": "Das Wildpferd unterm Kachelofen",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 46"
+  },
+  {
+   "id": "E03-03",
+   "brett": "E03",
+   "position": 3,
+   "autor": "Wahl",
+   "titel": "Winterbucht",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 47"
+  },
+  {
+   "id": "E03-04",
+   "brett": "E03",
+   "position": 4,
+   "autor": "Mankell",
+   "titel": "Der Hund, der unterwegs zu einem Stern war",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 48"
+  },
+  {
+   "id": "E03-05",
+   "brett": "E03",
+   "position": 5,
+   "autor": "Drvenkar",
+   "titel": "touch the flame",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 49"
+  },
+  {
+   "id": "E03-06",
+   "brett": "E03",
+   "position": 6,
+   "autor": "Timm",
+   "titel": "Der Schatz auf Pagensand",
+   "status": "lesbar",
+   "hinweis": "SZ Junge Bibliothek Nr. 50"
+  },
+  {
+   "id": "E03-07",
+   "brett": "E03",
+   "position": 7,
+   "autor": "Weldin",
+   "titel": "Häschen in der Grube",
+   "status": "lesbar"
+  },
+  {
+   "id": "E03-08",
+   "brett": "E03",
+   "position": 8,
+   "autor": "Weldin",
+   "titel": "Himpelchen und Pimpelchen",
+   "status": "lesbar"
+  },
+  {
+   "id": "E03-09",
+   "brett": "E03",
+   "position": 9,
+   "autor": null,
+   "titel": "Der große Krimispaß (Kommissar Kugelblitz)",
+   "status": "teilweise",
+   "hinweis": "liegt auf tieferem Brett, Autor nicht sichtbar"
+  },
+  {
+   "id": "E04-01",
+   "brett": "E04",
+   "position": 1,
+   "autor": "Thomas Brezina",
+   "titel": "Ein Superfall für dich und das Tiger-Team 3: Schreie aus dem Geisterhaus",
+   "status": "lesbar"
+  },
+  {
+   "id": "E04-02",
+   "brett": "E04",
+   "position": 2,
+   "autor": "Thomas Brezina",
+   "titel": "Ein Superfall für dich und das Tiger-Team 4: In den Händen der Grabräuber",
+   "status": "lesbar"
+  },
+  {
+   "id": "E04-03",
+   "brett": "E04",
+   "position": 3,
+   "autor": "Thomas Brezina",
+   "titel": "Ein Superfall für dich und das Tiger-Team 7: Wohin verschwand die 6a?",
+   "status": "lesbar"
+  },
+  {
+   "id": "E04-04",
+   "brett": "E04",
+   "position": 4,
+   "autor": "Thomas Brezina",
+   "titel": "Tiger-Team 1: Donner-Tempel",
+   "status": "lesbar"
+  },
+  {
+   "id": "E04-05",
+   "brett": "E04",
+   "position": 5,
+   "autor": "Thomas Brezina",
+   "titel": "Tiger-Team 7: Alptraum-Helikopter",
+   "status": "lesbar"
+  },
+  {
+   "id": "E04-06",
+   "brett": "E04",
+   "position": 6,
+   "autor": "Thomas Brezina",
+   "titel": "Tiger-Team 11: Gruselgondel",
+   "status": "lesbar"
+  },
+  {
+   "id": "E04-07",
+   "brett": "E04",
+   "position": 7,
+   "autor": "Thomas Brezina",
+   "titel": "Tiger-Team 18: Feuerauge",
+   "status": "lesbar"
+  },
+  {
+   "id": "E04-08",
+   "brett": "E04",
+   "position": 8,
+   "autor": "Thomas Brezina",
+   "titel": "Tiger-Team 19: Der Reiter",
+   "status": "lesbar"
+  },
+  {
+   "id": "E04-09",
+   "brett": "E04",
+   "position": 9,
+   "autor": "Thomas Brezina",
+   "titel": "Tiger-Team 25: Internet-Banditen",
+   "status": "lesbar"
+  },
+  {
+   "id": "E04-10",
+   "brett": "E04",
+   "position": 10,
+   "autor": "Thomas Brezina",
+   "titel": "Tiger-Team 26: Saurier-Friedhof",
+   "status": "lesbar"
+  },
+  {
+   "id": "E04-11",
+   "brett": "E04",
+   "position": 11,
+   "autor": "Thomas Brezina",
+   "titel": "Tiger-Team 29: Das Schwert",
+   "status": "lesbar"
+  },
+  {
+   "id": "E04-12",
+   "brett": "E04",
+   "position": 12,
+   "autor": "Thomas Brezina",
+   "titel": "Tiger-Team 31: Schatzjagd",
+   "status": "lesbar"
+  },
+  {
+   "id": "E04-13",
+   "brett": "E04",
+   "position": 13,
+   "autor": "Thomas Brezina",
+   "titel": "Tiger-Team 32: Festung der Haie",
+   "status": "lesbar"
+  },
+  {
+   "id": "E04-14",
+   "brett": "E04",
+   "position": 14,
+   "autor": "Thomas Brezina",
+   "titel": "Tiger-Team 37: Das Piraten-Logbuch",
+   "status": "lesbar"
+  },
+  {
+   "id": "E04-15",
+   "brett": "E04",
+   "position": 15,
+   "autor": "Thomas Brezina",
+   "titel": "Tiger-Team 40: Geheimtreff Schule – Mitternacht",
+   "status": "lesbar"
+  },
+  {
+   "id": "E04-16",
+   "brett": "E04",
+   "position": 16,
+   "autor": "Thomas Brezina",
+   "titel": "Tiger-Team: Der giftgrüne Skorpion",
+   "status": "lesbar"
+  },
+  {
+   "id": "E04-17",
+   "brett": "E04",
+   "position": 17,
+   "autor": "Thomas Brezina",
+   "titel": "Tiger-Team: Ufofall",
+   "status": "lesbar"
+  },
+  {
+   "id": "E04-18",
+   "brett": "E04",
+   "position": 18,
+   "autor": "Thomas Brezina",
+   "titel": "Tiger-Team: Hundefall",
+   "status": "lesbar"
+  },
+  {
+   "id": "E04-19",
+   "brett": "E04",
+   "position": 19,
+   "autor": "Thomas Brezina",
+   "titel": "Tiger-Team: Zirkusfall",
+   "status": "lesbar"
+  },
+  {
+   "id": "E04-20",
+   "brett": "E04",
+   "position": 20,
+   "autor": "von der Grün",
+   "titel": "Vorstadtkrokodile",
+   "status": "lesbar"
+  },
+  {
+   "id": "E04-21",
+   "brett": "E04",
+   "position": 21,
+   "autor": null,
+   "titel": "Lego Ninjago: Angriff der Beißvipern",
+   "status": "teilweise",
+   "hinweis": "Titel nur teilweise lesbar"
+  },
+  {
+   "id": "E05-01",
+   "brett": "E05",
+   "position": 1,
+   "autor": "Aimée Carter",
+   "titel": "Animox: Das Heulen der Wölfe",
+   "status": "lesbar"
+  },
+  {
+   "id": "E05-02",
+   "brett": "E05",
+   "position": 2,
+   "autor": "Tanya Stewner",
+   "titel": "Alea Aquarius 1: Der Ruf des Wassers",
+   "status": "lesbar"
+  },
+  {
+   "id": "E05-03",
+   "brett": "E05",
+   "position": 3,
+   "autor": "James Krüss",
+   "titel": "Timm Thaler oder Das verkaufte Lachen",
+   "status": "lesbar"
+  },
+  {
+   "id": "E05-04",
+   "brett": "E05",
+   "position": 4,
+   "autor": "Christelle Dabos",
+   "titel": "Die Spiegelreisende: Die Verlobten des Winters",
+   "status": "lesbar"
+  },
+  {
+   "id": "E05-05",
+   "brett": "E05",
+   "position": 5,
+   "autor": "Cressida Cowell",
+   "titel": "Drachenzähmen leicht gemacht 6: Handbuch für echte Helden",
+   "status": "lesbar"
+  },
+  {
+   "id": "E05-06",
+   "brett": "E05",
+   "position": 6,
+   "autor": "Veronica Roth",
+   "titel": "Die Bestimmung: Fours Geschichte",
+   "status": "lesbar"
+  },
+  {
+   "id": "E05-07",
+   "brett": "E05",
+   "position": 7,
+   "autor": "Ava Corrigan",
+   "titel": "Fate: The Winx Saga – Blooms Bestimmung",
+   "status": "lesbar"
+  },
+  {
+   "id": "E05-08",
+   "brett": "E05",
+   "position": 8,
+   "autor": "Scott Cawthon",
+   "titel": "Five Nights at Freddy's: The Silver Eyes",
+   "status": "lesbar",
+   "hinweis": "Autor laut Rücken „Cawthon“"
+  },
+  {
+   "id": "E05-09",
+   "brett": "E05",
+   "position": 9,
+   "autor": "Scott Cawthon",
+   "titel": "Five Nights at Freddy's: The Twisted Ones",
+   "status": "lesbar",
+   "hinweis": "Autor laut Rücken „Cawthon“"
+  },
+  {
+   "id": "E05-10",
+   "brett": "E05",
+   "position": 10,
+   "autor": "Scott Cawthon",
+   "titel": "Five Nights at Freddy's: The Fourth Closet",
+   "status": "lesbar",
+   "hinweis": "Autor laut Rücken „Cawthon“"
+  },
+  {
+   "id": "E05-11",
+   "brett": "E05",
+   "position": 11,
+   "autor": null,
+   "titel": "Sämtliche Fabeln der Antike",
+   "status": "lesbar",
+   "hinweis": "Anaconda"
+  },
+  {
+   "id": "E05-12",
+   "brett": "E05",
+   "position": 12,
+   "autor": null,
+   "titel": "Gespenstergeschichten",
+   "status": "lesbar",
+   "hinweis": "Schmökerbären, gondolino ab 8"
+  },
+  {
+   "id": "E05-13",
+   "brett": "E05",
+   "position": 13,
+   "autor": "Heike Abidi",
+   "titel": "Alles, was Mädchen wissen sollten, bevor sie 13 werden",
+   "status": "lesbar"
+  },
+  {
+   "id": "E05-14",
+   "brett": "E05",
+   "position": 14,
+   "autor": "Dorsch",
+   "titel": "Kosmos Blumenführer für unterwegs",
+   "status": "lesbar"
+  },
+  {
+   "id": "E05-15",
+   "brett": "E05",
+   "position": 15,
+   "autor": null,
+   "titel": null,
+   "status": "nicht lesbar",
+   "hinweis": "Buch mit Seitenschnitt nach außen"
+  },
+  {
+   "id": "E05-16",
+   "brett": "E05",
+   "position": 16,
+   "autor": null,
+   "titel": "Entdecke das Wasser: Die kleine Gewässerfibel",
+   "status": "lesbar",
+   "hinweis": "Kosmos"
+  },
+  {
+   "id": "E05-17",
+   "brett": "E05",
+   "position": 17,
+   "autor": "Bellmann",
+   "titel": "Welches Insekt ist das?",
+   "status": "lesbar"
+  },
+  {
+   "id": "E05-18",
+   "brett": "E05",
+   "position": 18,
+   "autor": null,
+   "titel": "Orientierung in der Natur",
+   "status": "teilweise",
+   "hinweis": "Ravensburger Expedition Natur"
+  },
+  {
+   "id": "E05-19",
+   "brett": "E05",
+   "position": 19,
+   "autor": null,
+   "titel": "Wir entdecken und bestimmen: Vögel",
+   "status": "teilweise",
+   "hinweis": "Kosmos Naturführer 3015"
+  },
+  {
+   "id": "E05-20",
+   "brett": "E05",
+   "position": 20,
+   "autor": "Kremer",
+   "titel": "Giftpflanzen",
+   "status": "lesbar",
+   "hinweis": "Kosmos Naturführer"
+  },
+  {
+   "id": "E05-21",
+   "brett": "E05",
+   "position": 21,
+   "autor": "Simon",
+   "titel": "Es liegt in der Luft",
+   "status": "teilweise"
+  },
+  {
+   "id": "E05-22",
+   "brett": "E05",
+   "position": 22,
+   "autor": null,
+   "titel": "Deutsche Sagen 1",
+   "status": "lesbar",
+   "hinweis": "it 481"
+  },
+  {
+   "id": "E05-23",
+   "brett": "E05",
+   "position": 23,
+   "autor": "Hecker u. a.",
+   "titel": "Der Kosmos Tier- und Pflanzenführer",
+   "status": "lesbar"
+  },
+  {
+   "id": "E05-24",
+   "brett": "E05",
+   "position": 24,
+   "autor": "Patrick Burow; Adrian Rouzbeh; Dallan Sam",
+   "titel": "Jurafakten",
+   "status": "lesbar",
+   "hinweis": "ullstein 06152"
+  },
+  {
+   "id": "E05-25",
+   "brett": "E05",
+   "position": 25,
+   "autor": "Walt Disney",
+   "titel": "Lustige Taschenbücher (Nr. 69)",
+   "status": "lesbar",
+   "hinweis": "Rücken ohne Einzeltitel"
+  },
+  {
+   "id": "E05-26",
+   "brett": "E05",
+   "position": 26,
+   "autor": "Walt Disney",
+   "titel": "Lustige Taschenbücher (Nr. 89)",
+   "status": "lesbar",
+   "hinweis": "Rücken ohne Einzeltitel"
+  },
+  {
+   "id": "E05-27",
+   "brett": "E05",
+   "position": 27,
+   "autor": "Walt Disney",
+   "titel": "Lustige Taschenbücher (Nr. 78)",
+   "status": "lesbar",
+   "hinweis": "Rücken ohne Einzeltitel"
+  },
+  {
+   "id": "E05-28",
+   "brett": "E05",
+   "position": 28,
+   "autor": "Walt Disney",
+   "titel": "Lustiges Taschenbuch Sonderband 8: Sommergeschichten",
+   "status": "lesbar"
+  },
+  {
+   "id": "E05-29",
+   "brett": "E05",
+   "position": 29,
+   "autor": "Walt Disney",
+   "titel": "Lustiges Taschenbuch Spezial 24",
+   "status": "lesbar"
+  },
+  {
+   "id": "E05-30",
+   "brett": "E05",
+   "position": 30,
+   "autor": "Uta Claus; Rolf Kutschera",
+   "titel": "Total tote Hose",
+   "status": "lesbar"
+  },
+  {
+   "id": "E05-31",
+   "brett": "E05",
+   "position": 31,
+   "autor": "Spirit Animals",
+   "titel": "Spirit Animals 1: Der Feind erwacht",
+   "status": "lesbar"
+  },
+  {
+   "id": "E05-32",
+   "brett": "E05",
+   "position": 32,
+   "autor": "Spirit Animals",
+   "titel": "Spirit Animals 2: Die Jagd beginnt",
+   "status": "lesbar"
+  },
+  {
+   "id": "E05-33",
+   "brett": "E05",
+   "position": 33,
+   "autor": "Aimée Carter",
+   "titel": "Der Fluch des Phönix",
+   "status": "lesbar"
+  },
+  {
+   "id": "E05-34",
+   "brett": "E05",
+   "position": 34,
+   "autor": "A. J. Lake",
+   "titel": "Chroniken der Dunkelheit: Eisrache",
+   "status": "lesbar"
+  },
+  {
+   "id": "E05-35",
+   "brett": "E05",
+   "position": 35,
+   "autor": "Douglas Adams",
+   "titel": "The Hitchhiker's Guide to the Galaxy",
+   "status": "lesbar"
+  },
+  {
+   "id": "E05-36",
+   "brett": "E05",
+   "position": 36,
+   "autor": "Douglas Adams",
+   "titel": "The Restaurant at the End of the Universe",
+   "status": "lesbar"
+  },
+  {
+   "id": "E05-37",
+   "brett": "E05",
+   "position": 37,
+   "autor": "Douglas Adams",
+   "titel": "Life, the Universe and Everything",
+   "status": "lesbar"
+  },
+  {
+   "id": "E05-38",
+   "brett": "E05",
+   "position": 38,
+   "autor": "Douglas Adams",
+   "titel": "So Long, and Thanks for All the Fish",
+   "status": "lesbar"
+  },
+  {
+   "id": "E05-39",
+   "brett": "E05",
+   "position": 39,
+   "autor": "Douglas Adams",
+   "titel": "Mostly Harmless",
+   "status": "lesbar"
+  },
+  {
+   "id": "E06-01",
+   "brett": "E06",
+   "position": 1,
+   "autor": "Jeff Kinney",
+   "titel": "Gregs Tagebuch 1: Von Idioten umzingelt!",
+   "status": "lesbar"
+  },
+  {
+   "id": "E06-02",
+   "brett": "E06",
+   "position": 2,
+   "autor": "Jeff Kinney",
+   "titel": "Gregs Tagebuch 2: Gibt's Probleme?",
+   "status": "lesbar"
+  },
+  {
+   "id": "E06-03",
+   "brett": "E06",
+   "position": 3,
+   "autor": "Jeff Kinney",
+   "titel": "Gregs Tagebuch 3: Jetzt reicht's!",
+   "status": "lesbar"
+  },
+  {
+   "id": "E06-04",
+   "brett": "E06",
+   "position": 4,
+   "autor": "Jeff Kinney",
+   "titel": "Gregs Tagebuch 4: Ich war's nicht!",
+   "status": "lesbar"
+  },
+  {
+   "id": "E06-05",
+   "brett": "E06",
+   "position": 5,
+   "autor": "Jeff Kinney",
+   "titel": "Gregs Tagebuch 5: Geht's noch?",
+   "status": "lesbar"
+  },
+  {
+   "id": "E06-06",
+   "brett": "E06",
+   "position": 6,
+   "autor": "Jeff Kinney",
+   "titel": "Gregs Filmtagebuch: Endlich berühmt!",
+   "status": "lesbar"
+  },
+  {
+   "id": "E06-07",
+   "brett": "E06",
+   "position": 7,
+   "autor": "Jeff Kinney",
+   "titel": "Gregs Tagebuch 8: Echt übel!",
+   "status": "lesbar"
+  },
+  {
+   "id": "E06-08",
+   "brett": "E06",
+   "position": 8,
+   "autor": "Jeff Kinney",
+   "titel": "Gregs Tagebuch 9: Böse Falle!",
+   "status": "lesbar"
+  },
+  {
+   "id": "E06-09",
+   "brett": "E06",
+   "position": 9,
+   "autor": "Jeff Kinney",
+   "titel": "Gregs Tagebuch 10: So ein Mist!",
+   "status": "lesbar"
+  },
+  {
+   "id": "E06-10",
+   "brett": "E06",
+   "position": 10,
+   "autor": "Jeff Kinney",
+   "titel": "Gregs Tagebuch 11: Alles Käse!",
+   "status": "lesbar"
+  },
+  {
+   "id": "E06-11",
+   "brett": "E06",
+   "position": 11,
+   "autor": "Jeff Kinney",
+   "titel": "Gregs Tagebuch 12: Und tschüss!",
+   "status": "lesbar"
+  },
+  {
+   "id": "E06-12",
+   "brett": "E06",
+   "position": 12,
+   "autor": "Jeff Kinney",
+   "titel": "Gregs Tagebuch 13: Eiskalt erwischt!",
+   "status": "lesbar"
+  },
+  {
+   "id": "E06-13",
+   "brett": "E06",
+   "position": 13,
+   "autor": "Jeff Kinney",
+   "titel": "Gregs Tagebuch 14: Voll daneben!",
+   "status": "lesbar"
+  },
+  {
+   "id": "E06-14",
+   "brett": "E06",
+   "position": 14,
+   "autor": "Jeff Kinney",
+   "titel": "Ruperts Tagebuch: Zu nett für diese Welt!",
+   "status": "lesbar"
+  },
+  {
+   "id": "E06-15",
+   "brett": "E06",
+   "position": 15,
+   "autor": "Jeff Kinney",
+   "titel": "Gregs Tagebuch 16: Volltreffer!",
+   "status": "lesbar"
+  },
+  {
+   "id": "E06-16",
+   "brett": "E06",
+   "position": 16,
+   "autor": "Jeff Kinney",
+   "titel": "Gregs Tagebuch 15: Halt mal die Luft an!",
+   "status": "lesbar"
+  },
+  {
+   "id": "E06-17",
+   "brett": "E06",
+   "position": 17,
+   "autor": "Jeff Kinney",
+   "titel": "Gregs Tagebuch 6: Keine Panik!",
+   "status": "lesbar"
+  },
+  {
+   "id": "E06-18",
+   "brett": "E06",
+   "position": 18,
+   "autor": "Jeff Kinney",
+   "titel": "Gregs Tagebuch 7: Dumm gelaufen!",
+   "status": "lesbar"
+  },
+  {
+   "id": "E07-01",
+   "brett": "E07",
+   "position": 1,
+   "autor": "Schlichtmann; Bohn",
+   "titel": "Mattis und die Sache mit den Schulklos",
+   "status": "lesbar"
+  },
+  {
+   "id": "E07-02",
+   "brett": "E07",
+   "position": 2,
+   "autor": "Schlichtmann; Bohn",
+   "titel": "Mattis – Schnipp, schnapp, Haare ab!",
+   "status": "lesbar"
+  },
+  {
+   "id": "E07-03",
+   "brett": "E07",
+   "position": 3,
+   "autor": "Schlichtmann; Bohn",
+   "titel": "Mattis und das klebende Klassenzimmer",
+   "status": "lesbar"
+  },
+  {
+   "id": "E07-04",
+   "brett": "E07",
+   "position": 4,
+   "autor": "Angela Sommer-Bodenburg",
+   "titel": "Der kleine Vampir 1",
+   "status": "lesbar",
+   "hinweis": "Hardcover, rot"
+  },
+  {
+   "id": "E07-05",
+   "brett": "E07",
+   "position": 5,
+   "autor": "Angela Sommer-Bodenburg",
+   "titel": "Anton und der kleine Vampir 1: Der geheimnisvolle Patient",
+   "status": "lesbar"
+  },
+  {
+   "id": "E07-06",
+   "brett": "E07",
+   "position": 6,
+   "autor": "Angela Sommer-Bodenburg",
+   "titel": "Anton und der kleine Vampir 4: Böse Überraschungen",
+   "status": "lesbar"
+  },
+  {
+   "id": "E07-07",
+   "brett": "E07",
+   "position": 7,
+   "autor": "Angela Sommer-Bodenburg",
+   "titel": "Anton und der kleine Vampir 2: In der Höhle des Löwen",
+   "status": "lesbar"
+  },
+  {
+   "id": "E07-08",
+   "brett": "E07",
+   "position": 8,
+   "autor": "Angela Sommer-Bodenburg",
+   "titel": "Der kleine Vampir",
+   "status": "lesbar",
+   "hinweis": "rotfuchs, Band 1 (20216), zweite Ausgabe von Band 1"
+  },
+  {
+   "id": "E07-09",
+   "brett": "E07",
+   "position": 9,
+   "autor": "Angela Sommer-Bodenburg",
+   "titel": "Der kleine Vampir in Gefahr",
+   "status": "lesbar"
+  },
+  {
+   "id": "E07-10",
+   "brett": "E07",
+   "position": 10,
+   "autor": "Angela Sommer-Bodenburg",
+   "titel": "Anton und der kleine Vampir 6: Die Klassenfahrt",
+   "status": "lesbar"
+  },
+  {
+   "id": "E07-11",
+   "brett": "E07",
+   "position": 11,
+   "autor": "Angela Sommer-Bodenburg",
+   "titel": "Der kleine Vampir zieht um",
+   "status": "lesbar"
+  },
+  {
+   "id": "E07-12",
+   "brett": "E07",
+   "position": 12,
+   "autor": "Angela Sommer-Bodenburg",
+   "titel": "Der kleine Vampir auf dem Bauernhof",
+   "status": "lesbar"
+  },
+  {
+   "id": "E07-13",
+   "brett": "E07",
+   "position": 13,
+   "autor": "Chloe Neill",
+   "titel": "Chicagoland Vampires: Ein Biss zu viel",
+   "status": "lesbar"
+  },
+  {
+   "id": "E07-14",
+   "brett": "E07",
+   "position": 14,
+   "autor": "Erin Hunter",
+   "titel": "Bravelands 2: Das Gesetz der Savanne",
+   "status": "lesbar"
+  },
+  {
+   "id": "E07-15",
+   "brett": "E07",
+   "position": 15,
+   "autor": "Erin Hunter",
+   "titel": "Bravelands 5: Goldene Wölfe",
+   "status": "teilweise",
+   "hinweis": "Titel/Band leicht unsicher"
+  },
+  {
+   "id": "E07-16",
+   "brett": "E07",
+   "position": 16,
+   "autor": "Erin Hunter",
+   "titel": "Survivor Dogs 1: Die verlassene Stadt",
+   "status": "lesbar"
+  },
+  {
+   "id": "E07-17",
+   "brett": "E07",
+   "position": 17,
+   "autor": "Erin Hunter",
+   "titel": "Survivor Dogs 6: Sturm der Hunde",
+   "status": "lesbar"
+  },
+  {
+   "id": "E07-18",
+   "brett": "E07",
+   "position": 18,
+   "autor": "Erin Hunter",
+   "titel": "Survivor Dogs 5: Gefährliche Freunde",
+   "status": "lesbar"
+  },
+  {
+   "id": "E07-19",
+   "brett": "E07",
+   "position": 19,
+   "autor": "Erin Hunter",
+   "titel": "Survivor Dogs 2: Ein verborgener Feind",
+   "status": "lesbar"
+  },
+  {
+   "id": "E08-01",
+   "brett": "E08",
+   "position": 1,
+   "autor": "Daniel Seiler",
+   "titel": "Die 50 besten Abenteuerspiele",
+   "status": "lesbar"
+  },
+  {
+   "id": "E08-02",
+   "brett": "E08",
+   "position": 2,
+   "autor": "Andreas Schlüter",
+   "titel": "Level 4 – Die Stadt der Kinder",
+   "status": "lesbar"
+  },
+  {
+   "id": "E09-01",
+   "brett": "E09",
+   "position": 1,
+   "autor": "Murphy",
+   "titel": "Alle Hexen fangen klein an",
+   "status": "lesbar"
+  },
+  {
+   "id": "E09-02",
+   "brett": "E09",
+   "position": 2,
+   "autor": "Rettich",
+   "titel": "Minni-Geschichten / Mein erstes Taschenbuch",
+   "status": "teilweise",
+   "hinweis": "zwei Titel auf dem Rücken"
+  },
+  {
+   "id": "E09-03",
+   "brett": "E09",
+   "position": 3,
+   "autor": "Erich Kästner",
+   "titel": "Die Schildbürger",
+   "status": "lesbar"
+  },
+  {
+   "id": "E09-04",
+   "brett": "E09",
+   "position": 4,
+   "autor": "Wilhelm Busch",
+   "titel": "Max und Moritz",
+   "status": "lesbar",
+   "hinweis": "kinder-detebe 2"
+  },
+  {
+   "id": "E09-05",
+   "brett": "E09",
+   "position": 5,
+   "autor": "Erich Kästner",
+   "titel": "Das Schwein beim Friseur",
+   "status": "lesbar"
+  },
+  {
+   "id": "E09-06",
+   "brett": "E09",
+   "position": 6,
+   "autor": "Erich Kästner",
+   "titel": "Emil und die 3 Zwillinge",
+   "status": "lesbar"
+  },
+  {
+   "id": "E09-07",
+   "brett": "E09",
+   "position": 7,
+   "autor": "Erich Kästner",
+   "titel": "Der 35. Mai",
+   "status": "lesbar"
+  },
+  {
+   "id": "E09-08",
+   "brett": "E09",
+   "position": 8,
+   "autor": "Simon & Desi",
+   "titel": "Katze mit Hut (Titelanfang abgeschnitten)",
+   "status": "teilweise"
+  },
+  {
+   "id": "E09-09",
+   "brett": "E09",
+   "position": 9,
+   "autor": "Wilhelm Busch",
+   "titel": "Max und Moritz",
+   "status": "lesbar",
+   "hinweis": "zweite Ausgabe"
+  },
+  {
+   "id": "E09-10",
+   "brett": "E09",
+   "position": 10,
+   "autor": null,
+   "titel": "Wir entdecken und bestimmen: Leben im Wald",
+   "status": "teilweise",
+   "hinweis": "Ravensburger 3045"
+  },
+  {
+   "id": "E09-11",
+   "brett": "E09",
+   "position": 11,
+   "autor": null,
+   "titel": "Entdecke den Wald: Die kleine Waldfibel",
+   "status": "teilweise"
+  },
+  {
+   "id": "E09-12",
+   "brett": "E09",
+   "position": 12,
+   "autor": "Guggenmos",
+   "titel": "Überraschungsgeschichten",
+   "status": "lesbar"
+  },
+  {
+   "id": "E09-13",
+   "brett": "E09",
+   "position": 13,
+   "autor": "Korschunow",
+   "titel": "Es war doch ein schöner Tag",
+   "status": "lesbar"
+  },
+  {
+   "id": "E09-14",
+   "brett": "E09",
+   "position": 14,
+   "autor": "Reiner Zimnik",
+   "titel": "Der Bär auf dem Motorrad",
+   "status": "lesbar",
+   "hinweis": "kinder-detebe 25"
+  },
+  {
+   "id": "E09-15",
+   "brett": "E09",
+   "position": 15,
+   "autor": "Rettich",
+   "titel": "Gesagt ist gesagt",
+   "status": "lesbar"
+  },
+  {
+   "id": "E09-16",
+   "brett": "E09",
+   "position": 16,
+   "autor": "Bond",
+   "titel": "Paddington … und seine Freunde",
+   "status": "lesbar"
+  },
+  {
+   "id": "E09-17",
+   "brett": "E09",
+   "position": 17,
+   "autor": "Bosse",
+   "titel": "Ein Garten so groß …",
+   "status": "lesbar"
+  },
+  {
+   "id": "E09-18",
+   "brett": "E09",
+   "position": 18,
+   "autor": "Jules Verne",
+   "titel": "Reise um die Erde in achtzig Tagen",
+   "status": "lesbar"
+  },
+  {
+   "id": "E09-19",
+   "brett": "E09",
+   "position": 19,
+   "autor": "Pausewang",
+   "titel": "Ich habe Hunger",
+   "status": "lesbar"
+  },
+  {
+   "id": "E09-20",
+   "brett": "E09",
+   "position": 20,
+   "autor": "O'Dell",
+   "titel": "Das verlassene Boot am Strand",
+   "status": "lesbar"
+  },
+  {
+   "id": "E09-21",
+   "brett": "E09",
+   "position": 21,
+   "autor": null,
+   "titel": null,
+   "status": "nicht lesbar",
+   "hinweis": "dünnes Heft mit Tigermuster ganz rechts"
+  },
+  {
+   "id": "E10-01",
+   "brett": "E10",
+   "position": 1,
+   "autor": "Scheck",
+   "titel": "365 Rätsel für ein ganzes Jahr",
+   "status": "lesbar"
+  },
+  {
+   "id": "E10-02",
+   "brett": "E10",
+   "position": 2,
+   "autor": "Elfie Donnelly",
+   "titel": "Servus Opa, sagte ich leise",
+   "status": "lesbar"
+  },
+  {
+   "id": "E10-03",
+   "brett": "E10",
+   "position": 3,
+   "autor": "Vinke",
+   "titel": "Sophie Scholl",
+   "status": "lesbar"
+  },
+  {
+   "id": "E10-04",
+   "brett": "E10",
+   "position": 4,
+   "autor": "Jan Off",
+   "titel": "200 Gramm Punkrock",
+   "status": "lesbar"
+  },
+  {
+   "id": "E10-05",
+   "brett": "E10",
+   "position": 5,
+   "autor": "Manuel; Kämpf",
+   "titel": "Rätsel-Ei um dich und mich",
+   "status": "lesbar"
+  },
+  {
+   "id": "E10-06",
+   "brett": "E10",
+   "position": 6,
+   "autor": "Kleberger",
+   "titel": "Ferien mit Oma",
+   "status": "lesbar"
+  },
+  {
+   "id": "E10-07",
+   "brett": "E10",
+   "position": 7,
+   "autor": "Gustav Schwab",
+   "titel": "Sagen des klassischen Altertums 3",
+   "status": "lesbar"
+  },
+  {
+   "id": "E10-08",
+   "brett": "E10",
+   "position": 8,
+   "autor": "Gustav Schwab",
+   "titel": "Sagen des klassischen Altertums 2",
+   "status": "lesbar"
+  },
+  {
+   "id": "E10-09",
+   "brett": "E10",
+   "position": 9,
+   "autor": "Gustav Schwab",
+   "titel": "Sagen des klassischen Altertums 1",
+   "status": "lesbar"
+  },
+  {
+   "id": "E10-10",
+   "brett": "E10",
+   "position": 10,
+   "autor": "Erich Kästner",
+   "titel": "Das doppelte Lottchen",
+   "status": "lesbar"
+  },
+  {
+   "id": "E10-11",
+   "brett": "E10",
+   "position": 11,
+   "autor": "Richard Sadoune",
+   "titel": "Fadenspannbilder",
+   "status": "teilweise",
+   "hinweis": "dünnes Heft"
+  },
+  {
+   "id": "E10-12",
+   "brett": "E10",
+   "position": 12,
+   "autor": "Betty Sue Cummings",
+   "titel": "Vergesst die Namen nicht",
+   "status": "lesbar"
+  },
+  {
+   "id": "E10-13",
+   "brett": "E10",
+   "position": 13,
+   "autor": "Otfried Preußler",
+   "titel": "Das kleine Gespenst",
+   "status": "lesbar"
+  },
+  {
+   "id": "E10-14",
+   "brett": "E10",
+   "position": 14,
+   "autor": "Judith Kerr",
+   "titel": "Warten bis der Frieden kommt",
+   "status": "lesbar"
+  },
+  {
+   "id": "E10-15",
+   "brett": "E10",
+   "position": 15,
+   "autor": "Fabian Lenk",
+   "titel": "Gefangen in der Welt der Würfel 2: Die Falle im Nether",
+   "status": "lesbar"
+  },
+  {
+   "id": "E10-16",
+   "brett": "E10",
+   "position": 16,
+   "autor": "Biber undercover",
+   "titel": "Ich schenk dir eine Geschichte (Welttag des Buches 2021)",
+   "status": "lesbar"
+  },
+  {
+   "id": "E10-17",
+   "brett": "E10",
+   "position": 17,
+   "autor": "Eric Carle",
+   "titel": "Von Kopf bis Fuß",
+   "status": "lesbar"
+  },
+  {
+   "id": "E10-18",
+   "brett": "E10",
+   "position": 18,
+   "autor": "Astrid Lindgren",
+   "titel": "Mio, mein Mio",
+   "status": "lesbar"
+  },
+  {
+   "id": "E10-19",
+   "brett": "E10",
+   "position": 19,
+   "autor": "Astrid Lindgren",
+   "titel": "Wir Kinder aus Bullerbü",
+   "status": "lesbar"
+  },
+  {
+   "id": "E10-20",
+   "brett": "E10",
+   "position": 20,
+   "autor": "Astrid Lindgren",
+   "titel": "Michel in der Suppenschüssel",
+   "status": "lesbar"
+  },
+  {
+   "id": "E10-21",
+   "brett": "E10",
+   "position": 21,
+   "autor": "Astrid Lindgren",
+   "titel": "Michel muß mehr Männchen machen",
+   "status": "lesbar"
+  },
+  {
+   "id": "E10-22",
+   "brett": "E10",
+   "position": 22,
+   "autor": "Astrid Lindgren",
+   "titel": "Lotta zieht um",
+   "status": "lesbar"
+  },
+  {
+   "id": "E10-23",
+   "brett": "E10",
+   "position": 23,
+   "autor": "Astrid Lindgren",
+   "titel": "Ronja Räubertochter",
+   "status": "lesbar"
+  },
+  {
+   "id": "E10-24",
+   "brett": "E10",
+   "position": 24,
+   "autor": "Astrid Lindgren",
+   "titel": "Michel bringt die Welt in Ordnung",
+   "status": "lesbar"
+  },
+  {
+   "id": "E10-25",
+   "brett": "E10",
+   "position": 25,
+   "autor": "Oliver Scherz",
+   "titel": "Keiner hält Don Carlo auf",
+   "status": "lesbar"
+  },
+  {
+   "id": "E10-26",
+   "brett": "E10",
+   "position": 26,
+   "autor": "Marc-Uwe Kling",
+   "titel": "Der Tag, an dem die Oma das Internet kaputt gemacht hat",
+   "status": "teilweise",
+   "hinweis": "Titel am Rücken abgekürzt („…an dem die Oma das Internet…“)"
+  },
+  {
+   "id": "E11-01",
+   "brett": "E11",
+   "position": 1,
+   "autor": "Charlotte Habersack",
+   "titel": "Bitte nicht öffnen 5: Magic!",
+   "status": "lesbar"
+  },
+  {
+   "id": "E11-02",
+   "brett": "E11",
+   "position": 2,
+   "autor": "Charlotte Habersack",
+   "titel": "Bitte nicht öffnen 1: Bissig!",
+   "status": "lesbar"
+  },
+  {
+   "id": "E11-03",
+   "brett": "E11",
+   "position": 3,
+   "autor": "Pete Johnson",
+   "titel": "Wie man 13 wird und überlebt",
+   "status": "lesbar"
+  },
+  {
+   "id": "E11-04",
+   "brett": "E11",
+   "position": 4,
+   "autor": "Ernst Jandl; Norman Junge",
+   "titel": "Fünfter sein",
+   "status": "lesbar"
+  },
+  {
+   "id": "E11-05",
+   "brett": "E11",
+   "position": 5,
+   "autor": "Erich Kästner",
+   "titel": "Till Eulenspiegel",
+   "status": "lesbar"
+  },
+  {
+   "id": "E11-06",
+   "brett": "E11",
+   "position": 6,
+   "autor": "Tharlet; Kopisch",
+   "titel": "Die Heinzelmännchen von Köln",
+   "status": "lesbar"
+  },
+  {
+   "id": "E11-07",
+   "brett": "E11",
+   "position": 7,
+   "autor": null,
+   "titel": "Such- und Findebuch Märchen",
+   "status": "lesbar",
+   "hinweis": "Duden"
+  },
+  {
+   "id": "E11-08",
+   "brett": "E11",
+   "position": 8,
+   "autor": null,
+   "titel": "Ich schenk dir eine Geschichte 2018",
+   "status": "lesbar",
+   "hinweis": "Welttag des Buches 2018"
+  },
+  {
+   "id": "E11-09",
+   "brett": "E11",
+   "position": 9,
+   "autor": null,
+   "titel": "Ich schenk dir eine Geschichte 2017: Das geheimnisvolle Spukhaus",
+   "status": "lesbar"
+  },
+  {
+   "id": "E11-10",
+   "brett": "E11",
+   "position": 10,
+   "autor": null,
+   "titel": "Ich schenk dir eine Geschichte 2016: Im Bann des Tornados",
+   "status": "lesbar"
+  },
+  {
+   "id": "E11-11",
+   "brett": "E11",
+   "position": 11,
+   "autor": "Franziska Gehm",
+   "titel": "Die Vampirschwestern 3: Ein zahnharter Auftrag",
+   "status": "lesbar"
+  },
+  {
+   "id": "E11-12",
+   "brett": "E11",
+   "position": 12,
+   "autor": "Bauer; Kneip",
+   "titel": "Der große Wissenstest für Kinder",
+   "status": "lesbar"
+  },
+  {
+   "id": "E11-13",
+   "brett": "E11",
+   "position": 13,
+   "autor": null,
+   "titel": "Die Bloggerbande: Raub auf leisen Pfoten",
+   "status": "lesbar"
+  },
+  {
+   "id": "E11-14",
+   "brett": "E11",
+   "position": 14,
+   "autor": "Antoine de Saint-Exupéry",
+   "titel": "Der Kleine Prinz",
+   "status": "lesbar"
+  },
+  {
+   "id": "E11-15",
+   "brett": "E11",
+   "position": 15,
+   "autor": null,
+   "titel": "Die Bloggerbande im Trikot-Trubel",
+   "status": "lesbar"
+  },
+  {
+   "id": "E11-16",
+   "brett": "E11",
+   "position": 16,
+   "autor": "Salah Naoura",
+   "titel": "Hilfe! Ich will hier raus!",
+   "status": "lesbar"
+  },
+  {
+   "id": "E11-17",
+   "brett": "E11",
+   "position": 17,
+   "autor": "Eve Marie Helm",
+   "titel": "555 Teekessel",
+   "status": "lesbar"
+  },
+  {
+   "id": "E11-18",
+   "brett": "E11",
+   "position": 18,
+   "autor": "Roald Dahl",
+   "titel": "BFG",
+   "status": "lesbar"
+  },
+  {
+   "id": "E11-19",
+   "brett": "E11",
+   "position": 19,
+   "autor": "Cornelia Funke",
+   "titel": "Hände weg von Mississippi",
+   "status": "lesbar"
+  },
+  {
+   "id": "E11-20",
+   "brett": "E11",
+   "position": 20,
+   "autor": "Ursel Scheffler",
+   "titel": "Kugelblitz als Weihnachtsmann",
+   "status": "lesbar"
+  },
+  {
+   "id": "E11-21",
+   "brett": "E11",
+   "position": 21,
+   "autor": "Ursel Scheffler",
+   "titel": "Kugelblitz auf Gaunerjagd durch Deutschland",
+   "status": "lesbar"
+  },
+  {
+   "id": "E11-22",
+   "brett": "E11",
+   "position": 22,
+   "autor": "Jennifer S. Holland",
+   "titel": "Ungleiche Freunde",
+   "status": "lesbar"
+  },
+  {
+   "id": "E11-23",
+   "brett": "E11",
+   "position": 23,
+   "autor": "Maria Seidemann",
+   "titel": "Rosalie",
+   "status": "lesbar"
+  },
+  {
+   "id": "E11-24",
+   "brett": "E11",
+   "position": 24,
+   "autor": "Julia Donaldson; Axel Scheffler",
+   "titel": "Für Hund und Katz ist auch noch Platz",
+   "status": "lesbar",
+   "hinweis": "Pappbilderbuch, stehend"
+  },
+  {
+   "id": "E12-01",
+   "brett": "E12",
+   "position": 1,
+   "autor": "David McKee",
+   "titel": "Elmars neuer Freund",
+   "status": "lesbar"
+  },
+  {
+   "id": "E12-02",
+   "brett": "E12",
+   "position": 2,
+   "autor": "David McKee",
+   "titel": "Elmar",
+   "status": "lesbar"
+  },
+  {
+   "id": "E12-03",
+   "brett": "E12",
+   "position": 3,
+   "autor": null,
+   "titel": "Deutsche Heldensagen",
+   "status": "teilweise",
+   "hinweis": "Rücken nur teilweise sichtbar"
+  },
+  {
+   "id": "E12-04",
+   "brett": "E12",
+   "position": 4,
+   "autor": null,
+   "titel": "Deutsche Sagen 2",
+   "status": "lesbar",
+   "hinweis": "it 481"
+  },
+  {
+   "id": "E12-05",
+   "brett": "E12",
+   "position": 5,
+   "autor": null,
+   "titel": "Die schönsten deutschen Kindergedichte",
+   "status": "lesbar"
+  },
+  {
+   "id": "E12-06",
+   "brett": "E12",
+   "position": 6,
+   "autor": "Ludwig; Gebhardt",
+   "titel": "Die 55 gefährlichsten Tiere der Welt",
+   "status": "lesbar",
+   "hinweis": "blv"
+  },
+  {
+   "id": "E12-07",
+   "brett": "E12",
+   "position": 7,
+   "autor": null,
+   "titel": "Meine Katze spinnt",
+   "status": "lesbar",
+   "hinweis": "NGV"
+  },
+  {
+   "id": "E12-08",
+   "brett": "E12",
+   "position": 8,
+   "autor": null,
+   "titel": "Klitzekleines Katzenbuch",
+   "status": "lesbar",
+   "hinweis": "dtv 8362"
+  },
+  {
+   "id": "E12-09",
+   "brett": "E12",
+   "position": 9,
+   "autor": null,
+   "titel": "Kleine Geschichten für Katzenfreunde",
+   "status": "lesbar"
+  },
+  {
+   "id": "E12-10",
+   "brett": "E12",
+   "position": 10,
+   "autor": "Enid Blyton",
+   "titel": "Geheimnis um einen unsichtbaren Dieb",
+   "status": "lesbar"
+  },
+  {
+   "id": "E12-11",
+   "brett": "E12",
+   "position": 11,
+   "autor": "Keller",
+   "titel": "Kleider machen Leute",
+   "status": "lesbar",
+   "hinweis": "Reclam XL"
+  },
+  {
+   "id": "E12-12",
+   "brett": "E12",
+   "position": 12,
+   "autor": "Büchner",
+   "titel": "Woyzeck / Leonce und Lena",
+   "status": "lesbar",
+   "hinweis": "Reclam"
+  },
+  {
+   "id": "E13-01",
+   "brett": "E13",
+   "position": 1,
+   "autor": "Hautzinger",
+   "titel": "Ratgeber Depression",
+   "status": "lesbar",
+   "hinweis": "Hogrefe"
+  },
+  {
+   "id": "E13-02",
+   "brett": "E13",
+   "position": 2,
+   "autor": "Holz-Greve",
+   "titel": "300 Fragen zur Schwangerschaft",
+   "status": "lesbar",
+   "hinweis": "GU Der große Kompass"
+  },
+  {
+   "id": "E13-03",
+   "brett": "E13",
+   "position": 3,
+   "autor": null,
+   "titel": "Der Walden Field Guide",
+   "status": "lesbar",
+   "hinweis": "ullstein 37660"
+  },
+  {
+   "id": "E13-04",
+   "brett": "E13",
+   "position": 4,
+   "autor": null,
+   "titel": "Frankreichs schönste Weinregionen",
+   "status": "lesbar",
+   "hinweis": "Merian live!"
+  },
+  {
+   "id": "E13-05",
+   "brett": "E13",
+   "position": 5,
+   "autor": null,
+   "titel": "Leonardo da Vinci",
+   "status": "lesbar",
+   "hinweis": "Kinder-Wissenskrimi"
+  },
+  {
+   "id": "E13-06",
+   "brett": "E13",
+   "position": 6,
+   "autor": "Walter-Jörg Langbein",
+   "titel": "Magische Welten",
+   "status": "lesbar",
+   "hinweis": "Moewig"
+  },
+  {
+   "id": "E13-07",
+   "brett": "E13",
+   "position": 7,
+   "autor": null,
+   "titel": "Die Welt des Unerklärlichen",
+   "status": "lesbar",
+   "hinweis": "Buch und Zeit"
+  },
+  {
+   "id": "E13-08",
+   "brett": "E13",
+   "position": 8,
+   "autor": null,
+   "titel": "London mit Kindern",
+   "status": "lesbar",
+   "hinweis": "National Geographic"
+  },
+  {
+   "id": "E13-09",
+   "brett": "E13",
+   "position": 9,
+   "autor": null,
+   "titel": null,
+   "status": "nicht lesbar",
+   "hinweis": "kleines rotes Heft zwischen London und Gedichte"
+  },
+  {
+   "id": "E13-10",
+   "brett": "E13",
+   "position": 10,
+   "autor": null,
+   "titel": "Gedichte, die glücklich machen",
+   "status": "lesbar",
+   "hinweis": "insel taschenbuch 4297"
+  },
+  {
+   "id": "E13-11",
+   "brett": "E13",
+   "position": 11,
+   "autor": null,
+   "titel": "Geschichten, die glücklich machen",
+   "status": "lesbar",
+   "hinweis": "insel taschenbuch 4296"
+  },
+  {
+   "id": "E13-12",
+   "brett": "E13",
+   "position": 12,
+   "autor": "Gustav Schwab",
+   "titel": "Die Sagen von Troja und von Irrfahrt und Heimkehr des Odysseus",
+   "status": "lesbar"
+  }
+ ]
+}
